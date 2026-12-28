@@ -510,7 +510,11 @@ html[data-question-mode='generated'] #question-source { max-width:55%; text-alig
 .study-note small { color: var(--wd-secondary); }
 #question-stem { white-space: pre-line; }
 
-/* Büyük başlık ve altındaki isim */
+/* Büyük başlık ve üstteki isim */
 .wd-page h1 em.hero-word { display: inline-block; font-style: normal; font-weight: 600; line-height: 1; }
-.wd-page h1:has(.hero-word) { margin-bottom: 10px; }
-.hero-byline { margin: 0 0 24px; font: 500 16px/1.5 var(--wd-font-body); color: var(--wd-secondary); }
+.owner-name { font: 600 24px/1.2 var(--wd-font-display); color: var(--wd-text); white-space: nowrap; }
+.owner-name--rail { display: none; }
+.owner-name--topbar { margin-left: auto; }
+@media (max-width: 1080px) { .owner-name--topbar { display: none; } .owner-name--rail { display: block; font-size: 22px; } }
+@media (min-width: 641px) and (max-width: 1080px) { .wd-rail { overflow: visible; } .brand-row { flex: 0 0 auto; width: auto; gap: 20px; } .wd-nav { width: auto; } .wd-nav ol { display: flex; } .wd-nav a { white-space: nowrap; } }
+@media (min-width: 641px) and (max-width: 760px) { .wd-rail { flex-wrap: wrap; } .brand-row { flex: 1 0 100%; justify-content: space-between; } }
