@@ -4,8 +4,8 @@
   --wd-paper: #f3efe4;
   --wd-paper-2: #eae4d6;
   --wd-ink: #1b1712;
-  --wd-gold: #e8b23a;
-  --wd-lemon: #ffd23e;
+  --wd-gold: #9b6be0;
+  --wd-lemon: #c49bff;
   --wd-sand: #cdbfa3;
   --wd-brick: #b4472f;
   --wd-moss: #5c6b4a;
@@ -81,12 +81,13 @@
   --wd-active-text: var(--wd-paper);
   --wd-success-text: var(--wd-moss);
   --wd-danger-text: var(--wd-brick);
-  --wd-focus: #6b4a00;
+  --wd-focus: #5b2e91;
   --wd-shadow-card: 6px 6px 0 rgba(205,191,163,.5);
   --wd-shadow-media: 5px 5px 0 rgba(205,191,163,.42);
   --wd-texture-dot: rgba(205,191,163,.16);
 }
 [data-theme='dark'] {
+  --wd-gold: #b98bed;
   color-scheme: dark;
   --wd-bg: #262624;
   --wd-surface: #2f2e2b;

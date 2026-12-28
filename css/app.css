@@ -103,7 +103,7 @@ summary { cursor: pointer; min-height: 48px; padding: 13px 0; }
 .page-footer { display: flex; justify-content: space-between; gap: 20px; padding: 16px 0 27px; font: 8px var(--wd-font-mono); color: var(--wd-muted); letter-spacing: .5px; }
 @font-face { font-family: 'Cikmislar Memorial'; src: url('../assets/fonts/memorial-regular.woff2') format('woff2'); font-style: normal; font-weight: 300 700; font-display: swap; }
 @font-face { font-family: 'Cikmislar Memorial'; src: url('../assets/fonts/memorial-italic.woff2') format('woff2'); font-style: italic; font-weight: 300 700; font-display: swap; }
-.ataturk-tribute { --tribute-bg: #191b1c; --tribute-text: #f3eee3; --tribute-muted: #c4bcad; --tribute-accent: #c3a879; display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); margin: 44px 0 0; background: var(--tribute-bg); color: var(--tribute-text); border: 1px solid #343532; isolation: isolate; }
+.ataturk-tribute { --tribute-bg: #191b1c; --tribute-text: #f3eee3; --tribute-muted: #c4bcad; --tribute-accent: #c3a6e8; display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); margin: 44px 0 0; background: var(--tribute-bg); color: var(--tribute-text); border: 1px solid #343532; isolation: isolate; }
 .ataturk-photograph { position: relative; min-height: 450px; overflow: hidden; }
 .ataturk-portrait { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; filter: grayscale(1) contrast(1.06) brightness(.9); }
 .ataturk-photograph::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg,transparent 58%,var(--tribute-bg)),linear-gradient(0deg,var(--tribute-bg),transparent 27%); pointer-events: none; }
