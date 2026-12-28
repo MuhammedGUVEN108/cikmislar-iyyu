@@ -329,7 +329,7 @@
     $('generated-mode-status').textContent=generatedMode?'Açık':`${generated.length} soru`;
     $('generated-intro').hidden=!generatedMode;
     $('hero-kicker').textContent=generatedMode?'GERÇEK DIŞI MOD · SLAYTTAN SORUYA.':'GEÇMİŞ SORULAR, YENİ BİR BAKIŞ.';
-    $('hero-title').innerHTML=generatedMode?'Yeni bir<br><em>soru.</em>':'Bir soru<br><em>daha.</em>';
+    $('hero-title').innerHTML=generatedMode?'Yeni bir<br><em>soru.</em>':'<em class="hero-word">Sorular</em>';
     $('hero-description').innerHTML=generatedMode?`Ders slaytlarından ${generatedExamNames.length} deneme, ${generated.length} teorik soru.<br>Seç, dene, açıklamasıyla öğren.`:'Yılını seç. Dersini belirle.<br>Bildiklerini bir sonraki soruda dene.';
     $('hero-question-count').textContent=all.length;
     $('hero-question-label').textContent=generatedMode?'deneme sorusu':'çıkmış soru';
