@@ -12,3 +12,14 @@ for(const q of Q){
   for(const o of q.options){const r=C.evaluate(q,o.label);evals++;assert.equal(r.result,key?(o.label===key?'correct':'wrong'):'review',q.id);}
 }
 console.log(`${Q.length} soru, ${graded} puanlı, ${evals} şık değerlendirmesi geçti`);
+// AI desteği: kapsam, anahtar uyumu ve şık metni
+const A=ctx.ARCHIVE_EXPLANATIONS,M=ctx.ARCHIVE_AI_MANIFEST;
+if(A){
+  const ex=new Set(M.excluded.map(x=>x.id));
+  for(const q of Q){const d=A[q.id];assert.equal(!d,ex.has(q.id),'AI kapsamı '+q.id);if(!d)continue;
+    assert(d.summary&&d.terms.length===2&&d.terms.every(t=>d.glossary[t]),q.id);
+    assert.equal(d.options.length,q.options.length);
+    d.options.forEach((o,i)=>{assert.equal(o.optionText,q.options[i].text,q.id);assert.equal(o.isCorrect,o.label===C.gradingKey(q),q.id);assert(o.reason,q.id);});}
+  assert.equal(Object.keys(A).length+ex.size,Q.length);
+  console.log(`AI desteği: ${Object.keys(A).length} soru, ${ex.size} dışarıda`);
+}

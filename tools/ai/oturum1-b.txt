@@ -1,0 +1,459 @@
+#1-47 D
+S Somon rengi plak Barrett özofagusunun bulgusudur. Eozinofilik özofajitte halkalar, uzunlamasına oluklar ve beyaz eksüda beklenir.
+A Doğrudur; epitelde yoğun eozinofil ve yüzeyel eozinofil kümeleri görülür.
+B Doğrudur; reflüye benzer yakınma ve yutma güçlüğü olabilir.
+C Doğrudur; astım, atopik dermatit ve besin alerjisi sık eşlik eder.
+D Yanlıştır; bu görünüm Barrett özofagusuna aittir.
+E Doğrudur; reflü özofajitinden farklı olarak proksimal bölge de tutulur.
+T Atopi=Alerjik hastalıklara kalıtsal yatkınlık.
+T Eozinofil=Alerji ve parazit yanıtında artan granüllü lökosit.
+#1-48 D
+S Uzun süren reflü Barrett özofagusuna, ardından displazi ve adenokarsinoma ilerleyebilir. En önemli öncü lezyon Barrett’tır.
+A Akalazya daha çok skuamöz hücreli karsinom riskini artırır.
+B Alkol skuamöz hücreli karsinom için temel risk etkenidir.
+C Sigara riski artırır ama adenokarsinomda Barrett kadar belirleyici değildir.
+D Adenokarsinomların çoğu Barrett zemininde gelişir.
+E Aflatoksinler hepatosellüler karsinomla ilişkilidir.
+T Barrett özofagusu=Alt özofagusta skuamöz epitelin intestinal tip epitele dönüşmesi.
+T Displazi=Epitelde kanser öncesi hücresel ve yapısal bozulma.
+#1-49 D
+S Reflü öyküsü, somon renkli mukoza ve goblet hücreli intestinal epitel birlikte Barrett özofagusunu gösterir.
+A Kandida özofajitinde beyaz plaklar ve mantar hifleri görülür.
+B Mallory–Weiss şiddetli kusma sonrası mukoza yırtığıdır.
+C HSV özofajitinde zımba deliği ülserler ve viral inklüzyonlar beklenir.
+D Goblet hücreli intestinal metaplazi Barrett’ın tanısal bulgusudur.
+E Chagas hastalığı kas arası sinir ağını bozup akalazya benzeri tablo yapar.
+T Goblet hücresi=Mukus salgılayan, bağırsağa özgü kadeh biçimli hücre.
+T Z çizgisi=Özofagus ve mide mukozasının birleştiği sınır.
+#1-50 A
+S İleri yaş, alt karın ağrısı, ateş ve nötrofilik lökositoz divertiküliti düşündürür. Belirgin kanama divertikülitte daha seyrektir, bu yüzden ayırıcı tanı da yapılmalıdır.
+A Yaş ve akut iltihap bulguları en çok divertikülitle uyumludur.
+B Apandisitte ağrı tipik olarak sağ alt kadrana yerleşir ve taze kan beklenmez.
+C Rektum karsinomu genellikle sinsi seyreder; akut ateş ve lökositoz ön planda değildir.
+D Crohn hastalığı daha çok genç yaşta ve kronik ishalle başlar.
+E Tübüler adenom çoğunlukla belirtisizdir, ateş yapmaz.
+T Divertikül=Bağırsak duvarının dışa doğru kese biçiminde çıkıntısı.
+T Lökositoz=Kanda lökosit sayısının artması.
+#1-52 D
+S Juvenil polipler en sık rektum ve kolonda görülür. Duodenum tipik yerleşim değildir.
+A Doğrudur; sporadik olanlar çoğunlukla tektir.
+B Doğrudur; genişlemiş kistik bezler içeren hamartomlardır.
+C Doğrudur; çoğu beş yaş altındaki çocuklarda saptanır.
+D Yanlıştır; olağan yerleşim rektosigmoid bölgedir.
+E Doğrudur; ağrısız rektal kanama sık başvuru nedenidir.
+T Hamartom=Bulunduğu bölgenin olgun dokularının düzensiz çoğalması.
+T Rektosigmoid=Sigmoid kolon ile rektumun birleştiği bölge.
+#1-53 D
+S Bağışıklığı baskılanmış hastada gri-beyaz psödomembran kandida özofajitini gösterir. Örtü mantar hifleri ve iltihap hücrelerinden oluşur.
+A Herpes tipik olarak zımba deliği görünümlü ülserler yapar.
+B Radyasyon damar hasarı, ülser ve fibrozis oluşturur.
+C Alkali yanığında kostik öyküsü ve likefaksiyon nekrozu beklenir.
+D Kandida mukozayı yaygın beyaz örtüyle kaplar.
+E Sitomegalovirüs daha çok sığ ve geniş ülserler yapar.
+T Psödomembran=Fibrin, nekrotik doku ve hücrelerden oluşan yalancı zar.
+T Fırsatçı enfeksiyon=Bağışıklık zayıfladığında hastalık yapan etkenlerin enfeksiyonu.
+#1-54 C
+S Rektal kanama, mukus akıntısı ve anterior rektal lezyon klasik üçlüdür. Görsellerdeki yüzey aşınması ve bezler arasına giren düz kas lifleri soliter rektal ülserle uyumludur.
+A Hiperplastik polipte yüzeyde testere dişi yapı görülür, bu klinik beklenmez.
+B Tübüler adenomda bezlerde displazi olmalıdır.
+C Mukozal prolapsusa bağlı fibromüsküler çoğalma bu tanıyı destekler.
+D Tübülovillöz adenom displazili tübüler ve villöz yapı içerir.
+E Sesil serrated lezyon daha çok sağ kolondadır.
+T Mukozal prolapsus=Mukozanın gevşeyip lümene veya dışarı sarkması.
+T Lamina propria=Mukozada epitelin altındaki gevşek bağ dokusu.
+#1-55 A
+S Peutz–Jeghers sendromunun polipleri hamartomatözdür. Dallanan düz kas demetleri tipiktir.
+A Sendromun belirleyici polip tipi hamartomatöz poliptir.
+B Tübüler adenomlar FAP’ta ön plandadır.
+C Tübülovillöz adenom sendromun tipik polibi değildir.
+D Villöz adenom da tipik lezyon değildir.
+E Hiperplastik polip sendromu tanımlamaz.
+T Peutz–Jeghers sendromu=STK11 ile ilişkili, mukokutanöz pigmentasyon ve hamartomatöz poliplerle giden sendrom.
+T Arborizan düz kas=Polip içinde ağaç dalı gibi yayılan düz kas demetleri.
+#1-56 A
+S Meckel divertikülünde en sık gastrik mukoza bulunur. Buradaki asit komşu ileumda ülser ve kanama yapabilir.
+A En sık heterotopik dokudur ve kanamanın temel nedenidir.
+B Pankreas dokusu ikinci sıklıkta bulunur.
+C Kolonik mukoza daha seyrektir.
+D Endometriozis doğumsal heterotopi değildir.
+E Hepatobiliyer doku çok nadirdir.
+T Meckel divertikülü=Omfalomezenterik kanalın kapanmamasıyla ileumda kalan gerçek divertikül.
+T Heterotopi=Normal dokunun olağan dışı bir yerde bulunması.
+#1-57 E
+S Pankreas karsinomu ileri yaş hastalığıdır, çoğu 60–80 yaş arasında görülür. 30–50 yaş aralığı tipik değildir.
+A Doğrudur; sigara en güçlü çevresel risk etkenidir.
+B Doğrudur; olguların yaklaşık %60’ı baş bölgesindedir.
+C Doğrudur; çoğu duktal adenokarsinomdur.
+D Doğrudur; belirgin desmoplastik stroma tipiktir.
+E Yanlıştır; hastalık daha ileri yaşta sıktır.
+T Duktal adenokarsinom=Kanal epitelinden kaynaklanan malign bez tümörü.
+T Desmoplastik stroma=Tümörün uyardığı yoğun fibröz bağ dokusu.
+#1-58 C
+S KIT mutasyonu gastrointestinal stromal tümörde (GIST) bakılır. KRAS, BRAF, MSI ve MLH1 metilasyonu kolorektal karsinomda kullanılır.
+A MLH1 metilasyonu sporadik MSI tümörünü Lynch sendromundan ayırmaya yardım eder.
+B BRAF prognoz ve tedavi seçimi için incelenir.
+C KIT kolorektal adenokarsinomun rutin belirteci değildir.
+D MSI, immünoterapi kararı ve Lynch taramasında önemlidir.
+E KRAS mutasyonu anti-EGFR tedaviye direnci öngörür.
+T Mikrosatellit instabilitesi=DNA uyumsuzluk onarımı bozulunca kısa tekrar dizilerinin uzunluğunun değişmesi.
+T GIST=Cajal hücreleriyle ilişkili, çoğu KIT mutasyonlu mezenkimal tümör.
+#1-59 D
+S Over tipi stroma müsinöz kistik neoplazmın ayırt edici özelliğidir. Çoğunlukla kadınlarda, pankreas gövde ve kuyruğunda görülür.
+A Pankreatoblastom çocukluk çağının nadir malign tümörüdür.
+B Seröz kistadenom glikojenden zengin küboidal hücreler içerir, over tipi stroması yoktur.
+C Asiner neoplazm enzim salgılayan asiner hücre farklılaşması gösterir.
+D Müsin üreten epitel ve over benzeri stroma bu tanıyı koydurur.
+E Solid psödopapiller neoplazm genç kadınlarda görülür ve psödopapiller yapı içerir.
+T Over benzeri stroma=Epitel altında yoğun iğsi hücrelerden oluşan, hormon reseptörü taşıyabilen doku.
+T Müsinöz=Mukus üreten hücrelerle ilgili.
+#1-60 C
+S Oral kontraseptif kullanan genç kadında portal alan içermeyen lezyon hepatosellüler adenomdur. En önemli komplikasyonlardan biri rüptür ve karın içi kanamadır.
+A Yanlıştır; genellikle sirozsuz karaciğerde gelişir.
+B Yanlıştır; malign dönüşüm riski genel olarak düşüktür.
+C Doğrudur; özellikle büyük ve yüzeye yakın adenomlar kanayabilir.
+D Yanlıştır; kadınlarda daha sıktır.
+E Yanlıştır; yüksek riskli değişiklik beta-katenin mutasyonudur.
+T Hepatosellüler adenom=Hepatositlerden oluşan, portal alan içermeyen iyi huylu tümör.
+T Beta-katenin=Mutasyonunda hücre çoğalmasını artırabilen WNT yolu proteini.
+#1-61 C
+S Karaciğerde en sık görülen iyi huylu tümör kavernöz hemanjiyomdur. Çoğu belirtisizdir ve rastlantıyla bulunur.
+A Fokal nodüler hiperplazi hemanjiyomdan daha seyrektir.
+B Karaciğer lipomu nadirdir.
+C Hemanjiyom kanla dolu damar boşluklarından oluşur.
+D Karaciğer leiomyomu çok nadirdir.
+E Bu ad malign bir lezyonu anlatır, benign değildir.
+T Kavernöz hemanjiyom=Geniş, endotelle döşeli damar boşluklarından oluşan iyi huylu tümör.
+T Fokal nodüler hiperplazi=Santral skarı olabilen, damar anomalisine bağlı hepatosit çoğalması.
+#1-62 C
+S Ülseratif kolit öyküsü, yüksek ALP ve kolanjiyografide boğumlu safra yolları primer sklerozan kolanjiti gösterir. Hastalık kolektomiden sonra da ilerleyebilir.
+A Akut kolesistitte sağ üst kadran ağrısı ve ateş beklenir.
+B Akut pankreatit şiddetli karın ağrısı ve enzim yüksekliği yapar.
+C Darlık ve genişlemelerin art arda gelmesi tipik “tespih” görünümüdür.
+D Akut hepatitte aminotransferazlar öne çıkar, safra yolu darlığı görülmez.
+E Wilson hastalığı bakır birikimiyle gider, kolanjiyografi bulgusu bu değildir.
+T Primer sklerozan kolanjit=Safra yollarının iltihap ve fibrozisle daraldığı kronik hastalık.
+T Kolestaz=Safra akışının azalması veya durması.
+#1-63 C
+S Ülseratif kolit rektumdan başlar ve kesintisiz ilerler. İltihap esas olarak mukoza ve yüzeyel submukozayla sınırlıdır.
+A Yanlıştır; tutulum rektumdan başlar, ince bağırsaktan değil.
+B Yanlıştır; atlayan lezyonlar Crohn hastalığına özgüdür.
+C Doğrudur; Crohn’daki transmural tutulumdan bu özellikle ayrılır.
+D Yanlıştır; fistül Crohn hastalığında sıktır.
+E Yanlıştır; rektum hemen her zaman tutulur.
+T Transmural=Organ duvarının bütün katmanlarını tutan.
+T Fistül=İki boşluk veya boşlukla deri arasında oluşan anormal yol.
+#1-64 C
+S Crohn hastalığında iltihap bağırsak duvarının tamamını tutar. Fissür, fistül ve darlık bu nedenle gelişir.
+A Yanlıştır; yalnız mukozal tutulum ülseratif koliti tanımlar.
+B Yanlıştır; Crohn en sık terminal ileumu tutar, rektum korunabilir.
+C Doğrudur; transmural iltihap temel özelliktir.
+D Yanlıştır; p-ANCA daha çok ülseratif kolitte, ASCA Crohn’da pozitiftir.
+E Yanlıştır; toksik megakolon daha çok ülseratif kolitle ilişkilidir.
+T ASCA=Crohn hastalığında görülebilen, Saccharomyces cerevisiae’ye karşı antikor.
+T Toksik megakolon=Kolonun ağır iltihapla aşırı genişlemesi ve sistemik toksisite.
+#1-65 E
+S Fissür ve striktür duvarın derin tutulumuyla ilgilidir, bu nedenle Crohn hastalığında sıktır. Ülseratif kolitte seyrektir.
+A Söylenebilir; hastalık rektumdan başlar ve sigmoid kolona uzanır.
+B Söylenebilir; ülserler arasında kalan yenilenen mukoza psödopolip yapar.
+C Söylenebilir; bütün kolonun tutulmasına pankolit denir.
+D Söylenebilir; lenfoid reaksiyon Crohn’daki kadar belirgin değildir.
+E Söylenemez; bunlar Crohn hastalığının özellikleridir.
+T Psödopolip=Ülserler arasında kabarık kalan mukoza adacığı.
+T Striktür=Bağırsak lümeninin kalıcı daralması.
+#1-66 D
+S Yaşlı ve aterosklerozlu hastada ani ağrı, kanlı dışkı ve keskin sınırlı segmental tutulum iskemik koliti gösterir.
+A Ülseratif kolitte rektumdan başlayan kesintisiz tutulum beklenir.
+B Crohn hastalığı daha kronik seyreder ve damar riskiyle ilişkili değildir.
+C Enfeksiyöz kolitte ateş ve temas öyküsü daha belirgindir.
+D Damar hastalığı ve iskemik segment tanıyı destekler.
+E Kolon kanseri genellikle yavaş gelişir ve kitle oluşturur.
+T Hematokezya=Anüsten taze veya kırmızı kan gelmesi.
+T Splenik fleksura=İskemiye duyarlı, kolonun sol üst köşesi.
+#1-67 C
+S İntrahepatik gebelik kolestazı yalnız gebelikte ortaya çıkar. Kaşıntı ve safra asidi yüksekliği yapar, doğumdan sonra düzelir.
+A Viral hepatit gebelikte de görülür ama gebeliğe özgü değildir.
+B Otoimmün hepatit gebelikten bağımsız kronik bir hastalıktır.
+C Gebelik hormonları ve genetik yatkınlıkla ilişkilidir.
+D Primer biliyer kolanjit orta yaşta görülen otoimmün hastalıktır.
+E Wilson hastalığı kalıtsal bakır metabolizması bozukluğudur.
+T Safra asidi=Kolesterolden yapılan ve yağ emilimine yardım eden madde.
+T Kaşıntı=Kolestazda sık görülen, deride kaşıma isteği yaratan belirti.
+#1-68 C
+S Budd–Chiari sendromunda baskın üçlü hepatomegali, asit ve karın ağrısıdır. Splenomegali görülebilir ama baskın bulgu değildir.
+A Doğrudur; hepatik ven çıkışı tıkanınca karaciğer konjesyona uğrar.
+B Doğrudur; özellikle polisitemia vera önemli bir nedendir.
+C Söylenemez; dalak büyümesi portal hipertansiyona ikincil gelişebilir.
+D Doğrudur; pıhtılaşma eğilimi temel mekanizmadır.
+E Doğrudur; ikisi de tromboz riskini artırır.
+T Budd–Chiari sendromu=Karaciğerden kan çıkışının hepatik venler düzeyinde engellenmesi.
+T Hiperkoagülabilite=Kanın pıhtılaşma eğiliminin artması.
+#1-69 D
+S Çölyakta aranan antikorlar anti-tTG, anti-endomisyum ve deamide gliadin antikorlarıdır. p-ANCA daha çok ülseratif kolitle ilişkilidir.
+A Doğrudur; yatkın kişide gluten bağışıklık yanıtını başlatır.
+B Doğrudur; proksimal ince bağırsak gliadinle en çok karşılaşan bölgedir.
+C Doğrudur; intraepitelyal lenfosit artışı da görülür.
+D Yanlıştır; p-ANCA çölyak için tipik değildir.
+E Doğrudur; yaşam boyu glutensiz diyet temel tedavidir.
+T Anti-tTG=Doku transglutaminazına karşı gelişen, çölyak taramasında kullanılan antikor.
+T Villüs atrofisi=Emilim yüzeyini oluşturan villusların kısalması.
+#1-70 E
+S Rektum iki ayrı kaynaktan kanlandığı için iskemiden görece korunur. İskemik kolit en sık splenik fleksura gibi sınır bölgelerini tutar.
+A Doğrudur; arter veya ven tıkanıklığı iskemiye yol açabilir.
+B Doğrudur; ileri yaşta alt GİS kanamasının önemli nedenidir.
+C Doğrudur; hemoroid genişlemiş ince duvarlı venlerden oluşur.
+D Doğrudur; varisler belirgindir, asit ise bazı hastalarda gelişir.
+E Yanlıştır; rektum tutulumu seyrektir.
+T Sınır bölge=İki damar alanının birleştiği ve kan akımı azalınca kolay etkilenen yer.
+T Anjiyodisplazi=Mukoza ve submukozada kanayabilen genişlemiş damar oluşumu.
+#1-71 D
+S Antibiyotikle ilişkili psödomembranöz kolitin etkeni Clostridioides difficile’dir. C. perfringens besin zehirlenmesi ve gazlı gangren yapar.
+A Doğrudur; Shiga benzeri toksin böbrek damarlarını etkileyebilir.
+B Doğrudur; kolera kirli suyla yayılır.
+C Doğrudur; enterik ateş tifo ve paratifo tablosunu kapsar.
+D Yanlıştır; etken türü hatalı verilmiştir.
+E Doğrudur; aşı öncesi dönemde çocukluk çağının en önemli ağır ishal etkenidir.
+T Hemolitik üremik sendrom=Hemolitik anemi, trombositopeni ve böbrek yetmezliği birlikteliği.
+T Psödomembranöz kolit=C. difficile toksinleriyle kolonda yalancı zar oluşan iltihap.
+#1-72 E
+S Giardia intestinalis insanda giardiazis yapar. Akut veya kronik ishal ve malabsorpsiyona yol açabilir.
+A Söylenebilir; özellikle antikor eksikliği ağır ve inatçı enfeksiyona yatkınlık yaratır.
+B Söylenebilir; salgısal IgA ve IL-6 parazitin temizlenmesine yardım eder.
+C Söylenebilir; yağlı ve kötü kokulu dışkı görülebilir.
+D Söylenebilir; armut biçimli trofozoitler duodenum yüzeyinde izlenir.
+E Söylenemez; insan için bilinen bir patojendir.
+T Trofozoit=Protozoonun beslenen ve hareket eden biçimi.
+T Malabsorpsiyon=Besinlerin ince bağırsaktan yeterince emilememesi.
+#1-73 E
+S Biliyer atrezide safra yolları tıkanır, bu nedenle kolestazın obstrüktif nedenidir. Erken tanı cerrahi açısından önemlidir.
+A Kanal azlığı karaciğer içi bir gelişim bozukluğudur, mekanik tıkanma değildir.
+B Enfeksiyon ve metabolik hastalıklar hepatosit hasarıyla kolestaz yapar.
+C Taşıma bozukluğunda sorun safra bileşenlerinin hücreden atılmasıdır.
+D Neonatal hepatitte hepatosit iltihabı ön plandadır.
+E Safra yollarının yokluğu veya kapanması akışı doğrudan engeller.
+T Biliyer atrezi=Yenidoğanda karaciğer dışı safra yollarının kapanması.
+T Neonatal=Yaşamın ilk 28 gününe ait.
+#1-74 E
+S Primer biliyer kolanjit tipik olarak orta yaşlı kadınlarda görülür. Genç erkekler için karakteristik değildir.
+A Doğrudur; küçük ve orta boy intrahepatik kanallar yıkılır.
+B Doğrudur; hastaların büyük çoğunluğu kadındır.
+C Doğrudur; özellikle siroz geliştiğinde hepatosellüler karsinom riski artar.
+D Doğrudur; başka otoimmün hastalıklar sık eşlik eder.
+E Yanlıştır; yaş ve cinsiyet dağılımı buna uymaz.
+T Antimitokondriyal antikor=Primer biliyer kolanjit tanısında önemli otoantikor.
+T Non-süpüratif=İrin oluşturmayan iltihap.
+#1-75 C
+S Viral sialadenitte bez aralığında ödem ve lenfositten zengin iltihap görülür. Kabakulak bu tablonun en bilinen nedenidir.
+A Skuamöz metaplazi kronik irritasyon veya nekrotizan sialometaplazide beklenir.
+B Fibrozis ve asiner kayıp kronik sialadeniti düşündürür.
+C Akut viral enfeksiyona uygun bulgudur.
+D Granülom tüberküloz veya sarkoidoz gibi hastalıklarda aranır.
+E Mukus hücre artışı kabakulağın tanımlayıcı bulgusu değildir.
+T Sialadenit=Tükürük bezinin iltihabı.
+T İnterstisyum=Bezler ve damarlar arasındaki bağ dokusu.
+#1-76 B
+S Dental girişim sonrası damakta hızla gelişen ülser ve atipik mitoz bulunmaması nekrotizan sialometaplaziyi düşündürür. Görseldeki lobüler düzeni korunan skuamöz adacıklar bununla uyumludur.
+A Mukoepidermoid karsinomda müsinöz, ara ve epidermoid hücreler birlikte görülür.
+B İskemiye bağlı, kendiliğinden iyileşebilen ve kanseri taklit eden lezyondur.
+C Skuamöz hücreli karsinomda atipi ve düzensiz invazyon beklenir.
+D Lenfomada atipik lenfoid hücre infiltrasyonu olmalıdır.
+E Asinik hücreli karsinom seröz asinus benzeri hücrelerden oluşur.
+T Nekrotizan sialometaplazi=Tükürük bezinde iskemik nekroz ve skuamöz metaplaziyle giden iyi huylu lezyon.
+T Skuamöz metaplazi=Bir epitelin yassı epitele dönüşmesi.
+#1-77 E
+S Ağrı, ateş, irinli akıntı ve kanallarda nötrofil akut bakteriyel sialadeniti gösterir. En sık etken S. aureus’tur.
+A Kronik sialadenitte fibrozis, atrofi ve lenfositler öne çıkar.
+B Granülomatöz tipte epiteloid hücre kümeleri görülür.
+C Sjögren’de ağız ve göz kuruluğu ile lenfosit infiltrasyonu beklenir.
+D Sialadenozis iltihapsız ve ağrısız bez büyümesidir.
+E Pürülan akıntı ve nötrofiller tanıyı destekler.
+T Pürülan=İrin içeren.
+T Nötrofil=Akut bakteriyel iltihapta öne çıkan lökosit.
+#1-78 C
+S Mukus ekstravazasyon kisti ağız tabanında yerleşirse ranula denir. Mavimsi ve fluktuan görünüm tipiktir.
+A Dermoid kist epitelle döşelidir ve deri ekleri içerebilir.
+B Mukosel aynı mekanizmayla oluşur ama en sık alt dudaktadır.
+C Yerleşim ağız tabanı olduğu için en doğru ad ranuladır.
+D Sialolitiazis kanal taşıdır; yemekle artan ağrılı şişlik yapar.
+E Nekrotizan sialometaplazi genellikle damakta ülser oluşturur.
+T Psödokist=Epitelle döşeli olmayan kist benzeri boşluk.
+T Ekstravazasyon=İçeriğin kanal veya damar dışına, dokuya sızması.
+#1-79 D
+S Mikulicz hastalığında gözyaşı ve tükürük bezlerinde lenfositik infiltrasyon ve atrofi görülür. Günümüzde IgG4 ilişkili hastalık içinde ele alınır.
+A Yanlıştır; akut bakteriyel bir enfeksiyon değildir.
+B Yanlıştır; tutulum genellikle iki taraflı ve simetriktir.
+C Eskiden Sjögren ile birlikte değerlendirilirdi, bugün ayrı kabul edilir.
+D Lenfoplazmositik infiltrasyon ve asiner kayıp tabloya uyar.
+E Yanlıştır; mukus sızması mukosel ve ranulanın özelliğidir.
+T IgG4 ilişkili hastalık=IgG4 pozitif plazma hücreleri ve fibrozisle giden çok organlı hastalık.
+T Asiner atrofi=Salgı yapan hücre gruplarının küçülüp kaybolması.
+#1-80 C
+S Sjögren sendromunda lenfositler kanal epiteline girer ve lenfoepitelyal lezyon oluşturur. Diğer eşleştirmelerde mekanizmalar karıştırılmıştır.
+A Yanlıştır; ranula mukus sızmasına bağlıdır.
+B Yanlıştır; Mikulicz lenfoplazmositik infiltrasyonla gider.
+C Doğrudur; lenfoepitelyal lezyon Sjögren’in tipik bulgusudur.
+D Yanlıştır; ranula çoğunlukla epitelsiz psödokisttir.
+E Yanlıştır; akut pürülan iltihap bakteriyel sialadenittir.
+T Lenfoepitelyal lezyon=Lenfositlerin kanal epiteline girerek oluşturduğu hücre kümesi.
+T Sjögren sendromu=Tükürük ve gözyaşı bezlerini tutan otoimmün hastalık.
+#1-81 A
+S Warthin tümöründe çift sıralı onkositik epitel ve altında lenfoid stroma vardır. En sık parotiste ve sigara içenlerde görülür.
+A Bu birliktelik tanı koydurucudur.
+B Mukus ve epidermoid hücre birlikteliği mukoepidermoid karsinomu gösterir.
+C Kribriform yapı ve perinöral yayılım adenoid kistik karsinoma uyar.
+D Kondroid ve miksoid stroma pleomorfik adenomda görülür.
+E Seröz asinus benzeri hücreler asinik hücreli karsinomu düşündürür.
+T Onkosit=Mitokondriden zengin, pembe granüler sitoplazmalı hücre.
+T Stroma=Tümör veya organın destek dokusu.
+#1-82 D
+S Tükürük bezinin en sık malign tümörü mukoepidermoid karsinomdur. En sık parotiste görülür.
+A Adenoid kistik karsinom önemlidir ama daha seyrektir.
+B Asinik hücreli karsinom daha az görülür.
+C Birincil skuamöz hücreli karsinom tükürük bezinde nadirdir.
+D Seçenekler arasında en sık olandır.
+E Duktal karsinom seyrek ve agresiftir.
+T Mukoepidermoid karsinom=Müsinöz, ara ve epidermoid hücrelerden oluşan tükürük bezi kanseri.
+T Parotis=Kulak önündeki en büyük tükürük bezi.
+#1-83 B
+S Elek veya İsviçre peyniri görünümü klasik olarak adenoid kistik karsinomu gösterir. Başka tümörlerde de görülebildiği için tanı tüm bulgularla konur.
+A Mukoepidermoid karsinomda müsinöz ve epidermoid hücreler aranır.
+B Kribriform yapı ve perinöral invazyon bu tümörün klasik bulgularıdır.
+C Pleomorfik adenomda epitelle miksoid ve kondroid stroma bir aradadır.
+D Warthin’de onkositik epitel ve lenfoid stroma vardır.
+E Polimorf adenokarsinomda çeşitli yapılar karışır, kribriform alan tek başına yeterli değildir.
+T Kribriform=Elek gibi yuvarlak boşluklar içeren hücre düzeni.
+T Perinöral invazyon=Tümörün sinir kılıfı boyunca yayılması.
+#1-84 C
+S Yıllardır duran pleomorfik adenomun hızla büyümesi malign dönüşümü düşündürür. Ağrı ve fasiyal sinir tutulumu bu kuşkuyu güçlendirir.
+A Warthin tümörü iyi huyludur ve fasiyal sinir tutulumu beklenmez.
+B Asinik hücreli karsinom uzun süreli adenom öyküsünü açıklamaz.
+C Pleomorfik adenom zemininde gelişen karsinomdur.
+D Adenoid kistik karsinom siniri tutabilir ama öykü önceki adenomu gösteriyor.
+E Bazal hücreli adenom iyi huylu ve yavaş büyüyen tümördür.
+T Karsinom ex pleomorfik adenom=Önceden var olan pleomorfik adenomdan gelişen malign tümör.
+T Fasiyal sinir=Yüz mimik kaslarını çalıştıran yedinci kafa siniri.
+#1-85 B
+S Liken planusta T hücreleri bazal tabakaya saldırır. Bazal hücre dejenerasyonu ve epitel altında bant biçiminde lenfosit birikimi görülür.
+A Suprabazal akantoliz pemfigus vulgariste görülür.
+B Liken planusun temel iki bulgusunu birlikte verir.
+C Psödohif ve maya kandidiyazisi gösterir.
+D Epitel altı ayrışma büllöz pemfigoidde ön plandadır.
+E Granülomatöz iltihap başka hastalıkları düşündürür.
+T Bazal tabaka=Epitelin en altta, bölünen hücreleri içeren katmanı.
+T Wickham çizgileri=Liken planusta görülen ince beyaz ağsı çizgiler.
+#1-86 D
+S Lökoplaki, kazınmayan ve başka hastalıkla açıklanamayan beyaz plaktır. Hiperkeratoz ve akantoz görülür, displazi eşlik edebilir.
+A Kandidiyazis plağı genellikle kazınabilir ve mantar elemanları içerir.
+B Eritroplaki kırmızı görünür.
+C Liken planusta bant tarzı lenfosit infiltrasyonu beklenir.
+D Beyaz plak ve displazi lökoplakiyle uyumludur.
+E Pemfigus vulgaris kolay açılan bül ve erozyon yapar.
+T Hiperkeratoz=Keratin tabakasının kalınlaşması.
+T Akantoz=Epitelin dikensi hücre tabakasının kalınlaşması.
+#1-87 A
+S Pemfigus vulgariste desmoglein antikorları hücreler arası bağları koparır. Ayrışma bazal tabakanın hemen üstündedir.
+A Bazal hücreler tabanda kalır, üstte intraepitelyal bül oluşur.
+B Subepitelyal bül pemfigoid grubunu düşündürür.
+C Bazal membran kalınlaşması tanımlayıcı değildir.
+D Parakeratoz özgül olmayan bir keratinleşme bulgusudur.
+E Psödohif mantar enfeksiyonunda görülür.
+T Akantoliz=Epitel hücreleri arasındaki bağların çözülmesi.
+T Desmoglein=Desmozomlarda hücreleri birbirine bağlayan protein.
+#1-88 D
+S Büllöz pemfigoidde antikorlar hemidesmozomları hedefler. Epitel bazal membrandan bütün olarak ayrılır ve subepitelyal bül oluşur.
+A Pemfigus vulgariste bül epitel içindedir.
+B Kandidiyazis bül hastalığı değildir.
+C Lökoplakide hiperkeratoz görülür, bül beklenmez.
+D Subepitelyal ayrışma bu hastalığın temel bulgusudur.
+E Liken planusta küçük yarıklar olabilir ama tipik bulgu bant infiltrasyondur.
+T Hemidesmozom=Bazal hücreyi bazal membrana bağlayan yapı.
+T Bül=İçi sıvı dolu büyük kabarcık.
+#1-89 C
+S Eritroplaki lökoplakiden daha risklidir. Biyopside çoğunlukla yüksek dereceli displazi, karsinoma in situ veya invaziv karsinom bulunur.
+A Yanlıştır; displazi çok sıktır.
+B Yanlıştır; keratin azalıp epitel incelince lezyon kırmızı görünür.
+C Doğrudur; bu yüzden biyopsi gereklidir.
+D Yanlıştır; subepitelyal bül pemfigoid bulgusudur.
+E Yanlıştır; granüler hücre artışı liken planusta görülebilir.
+T Eritroplaki=Başka hastalıkla açıklanamayan kırmızı, kadifemsi mukoza lezyonu.
+T Karsinoma in situ=Bazal membranı aşmamış, epitelle sınırlı kanser.
+#1-90 C
+S Kortizol fazlalığı damarların katekolamin duyarlılığını ve sodyum tutulmasını artırır. Bu nedenle hipotansiyon değil hipertansiyon beklenir.
+A Beklenir; yağın yüzde birikmesiyle oluşur.
+B Beklenir; yağ gövdede toplanır, kol ve bacaklar incelir.
+C Beklenmez; hipotansiyon adrenal yetmezliği düşündürür.
+D Beklenir; kollajen kaybı deriyi inceltir.
+E Beklenir; kortizol kemik yapımını azaltır.
+T Cushing sendromu=Uzun süreli glukokortikoid fazlalığıyla oluşan klinik tablo.
+T Stria=Deride gerilme ve kollajen kaybına bağlı çizgi.
+#1-91 B
+S Gastrinoma sürekli gastrin salgılar ve asit çok artar. Sonuç, çoklu veya standart tedaviye dirençli peptik ülserdir.
+A Yanlıştır; asit salgısı artar.
+B Doğrudur; dirençli, tekrarlayan veya alışılmadık yerleşimli ülser tipiktir.
+C İntrinsik faktör eksikliği pernisiyöz anemide görülür.
+D Yanlıştır; asit arttığı için pH düşer.
+E Yanlıştır; gastrin mide mukozasında hipertrofi yapar.
+T Gastrinoma=Gastrin salgılayan nöroendokrin tümör.
+T Peptik ülser=Asit ve pepsinin etkisiyle oluşan mukoza kaybı.
+#1-92 C
+S Reaktif gastropati kimyasal hasardır. En sık nedenler safra reflüsü ve NSAİİ kullanımıdır.
+A Otoantikorlar otoimmün gastrite yol açar.
+B H. pylori nötrofilli kronik aktif gastrit yapar.
+C Her ikisi de mukozayı kimyasal yolla zedeler.
+D Virüsler tipik neden değildir.
+E Yağlı diyet bu lezyonun temel nedeni değildir.
+T Reaktif gastropati=İltihabın az, foveolar değişikliğin belirgin olduğu kimyasal mide hasarı.
+T NSAİİ=Prostaglandin yapımını azaltan steroid dışı antiinflamatuar ilaç.
+#1-93 C
+S Sirozda temel olay hepatik stellat hücrelerin etkinleşmesidir. Bu hücreler miyofibroblasta dönüşüp kollajen üretir.
+A Glikojen birikimi fibrozis başlatan temel olay değildir.
+B Kupffer hücreleri azalmaktan çok etkinleşir ve sitokin salgılar.
+C Tip I ve III kollajen yapımının ana kaynağıdır.
+D Sinüzoidal pencereler artmaz, kaybolur; buna kapillarizasyon denir.
+E Safra asidi yapımındaki azalma sonuç olabilir, temel neden değildir.
+T Hepatik stellat hücre=Disse aralığında A vitamini depolayan, etkinleşince kollajen üreten hücre.
+T Disse aralığı=Hepatosit ile sinüzoid endoteli arasındaki boşluk.
+#1-94 C
+S TGF-β1 stellat hücreyi en güçlü fibrojenik yönde uyaran sitokindir. Kollajen yapımını artırır, yıkımını azaltır.
+A IL-2 esas olarak T hücresi çoğalmasını destekler.
+B IFN-γ genellikle antifibrotik etki gösterir.
+C Karaciğer fibrozisinin ana sitokinidir.
+D IL-10 iltihabı baskılayan sitokindir.
+E TNF-β (lenfotoksin) bu süreçte başrolde değildir.
+T TGF-β1=Hücre dışı matriks yapımını artıran büyüme faktörü.
+T Fibrojenik=Bağ dokusu ve kollajen oluşumunu artıran.
+#1-95 C
+S Feokromositoma adrenal medulladaki kromafin hücrelerden kaynaklanır. Bu hücreler katekolamin, yani adrenalin ve noradrenalin salgılar.
+A Kortizol korteksin zona fasikülatasında yapılır.
+B Aldosteron zona glomerulozadan salgılanır.
+C Katekolamin fazlalığı atak hâlinde hipertansiyon, terleme ve çarpıntı yapar.
+D Adrenal androjenler zona retikülariste yapılır.
+E Östrojen salgısı bu tümörün özelliği değildir.
+T Kromafin hücre=Adrenal medullada katekolamin üreten hücre.
+T Metanefrin=Feokromositoma tanısında ölçülen katekolamin yıkım ürünü.
+#1-96 B
+S B12, metil-THF’nin THF’ye dönmesi için gereklidir. Eksikliğinde folat metil formunda hapsolur ve timidin sentezi aksar.
+A Folat emiliminin artması DNA sentezini bozmaz.
+B Kullanılabilir folat azalır, dTMP ve DNA yapımı yavaşlar.
+C Demir kullanımının azalması hem sentezi sorunudur.
+D Eritropoietin azalması böbrek hastalığı anemisinde görülür.
+E Globin zinciri bozukluğu talasemiyi tanımlar.
+T Metil-folat tuzağı=B12 yokluğunda folatın metil-THF biçiminde kalması.
+T Megaloblast=DNA sentezi geciktiği için iri kalan eritroid öncül hücre.
+#1-97 C
+S H. pylori gastritinde nötrofiller epitele girer ve aktif iltihap oluşur. Reaktif gastropatide iltihap azdır.
+A Epigastrik ağrı iki durumda da olabilir.
+B Eritem özgül olmayan endoskopik bulgudur.
+C Nötrofil infiltrasyonu H. pylori gastritini destekler.
+D Foveolar hiperplazi reaktif gastropatiyi destekler ama tek başına ayırt ettirmez.
+E Dispepsi iki hastalıkta da görülebilir.
+T Foveolar hiperplazi=Mide yüzey çukurcuklarının uzayıp kıvrımlı hâl alması.
+T Aktif gastrit=Mide epitelinde nötrofil bulunan gastrit.
+#1-98 E
+S Gelişmiş ülkelerde birincil adrenal yetmezliğin en sık nedeni otoimmün adrenalittir. Tüberküloz, yaygın olduğu bölgelerde önemini korur.
+A Hipofiz adenomu ikincil adrenal yetmezlik yapabilir.
+B Uzun süreli steroid ACTH’yi baskılar; bu da birincil değildir.
+C Tüberküloz önemli bir nedendir ama genel olarak en sık değildir.
+D Adrenal adenom daha çok hormon fazlalığı yapar.
+E Korteks otoimmün olarak yıkılır; 21-hidroksilaz antikoru görülebilir.
+T Addison hastalığı=Adrenal korteksin birincil yetmezliği.
+T Hiperpigmentasyon=ACTH ve öncüllerinin artışıyla deri renginin koyulaşması.

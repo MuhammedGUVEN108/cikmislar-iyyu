@@ -1,0 +1,207 @@
+#2-1 B
+S Chlamydia türleri daha çok genital, göz ve solunum yolu enfeksiyonu yapar. Diğer seçenekler bağırsak enfeksiyonu etkenidir.
+A Astrovirüs özellikle küçük çocuklarda ishal yapar.
+B Chlamydia klasik gastroenterit etkeni değildir.
+C Taenia saginata ince bağırsakta yaşayan sığır tenyasıdır.
+D Shigella basilli dizanteri etkenidir.
+E E. coli O157:H7 kanlı ishal yapabilir.
+T Zorunlu hücre içi bakteri=Yalnız konak hücresinde çoğalabilen bakteri; örneği Chlamydia.
+T Dizanteri=Kanlı ve mukuslu ishal.
+#2-2 A
+S HIV pozitif kişilerde özellikle Cryptosporidium gibi fırsatçı parazitler önemlidir. Shigella bu grubun tipik en sık etkeni değildir.
+A Yanlıştır; HIV’de Cryptosporidium, Cystoisospora ve Microsporidia akla gelir.
+B Doğrudur; lugol kist çekirdeklerini görünür kılar.
+C Doğrudur; dışkı antijeni invazif olmayan bir testtir.
+D Doğrudur; küçük çocukların önemli ishal etkenidir.
+E Doğrudur; yağ emilimi bozulduğu için dışkı yağlı olur.
+T Lugol=Parazit kistlerini boyamak için kullanılan iyotlu çözelti.
+T Cryptosporidium=Bağışıklığı baskılanmışlarda uzun süren sulu ishal yapan protozoon.
+#2-3 D
+S Parazit tanısında temel yöntem mikroskopidir. Antijen testleri ve PCR da kullanılır, kültür rutin değildir.
+A Doğrudur; APS zenginleştirme, TCBS seçici besiyeridir.
+B Doğrudur; laktozu kullanmaz ve H2S üretir.
+C Doğrudur; salgınlar çoğunlukla kirli sudan kaynaklanır.
+D Yanlıştır; kültür sınırlı sayıda parazit için kullanılır.
+E Doğrudur; kıvrık, martı kanadı biçimli Gram negatif basildir.
+T TCBS agar=Vibrio türlerini seçmek için kullanılan besiyeri.
+T Zenginleştirme besiyeri=Az sayıdaki etkenin çoğalmasını sağlayan sıvı ortam.
+#2-4 E
+S Alkali peptonlu su Vibrio için kullanılan zenginleştirme besiyeridir. EHEC tanısında yeri yoktur.
+A Uygulanabilir; O157:H7 sorbitolü geç kullanır veya kullanmaz.
+B Uygulanabilir; kromojenik agar şüpheli kolonileri renkle ayırır.
+C Uygulanabilir; stx genleri PCR ile gösterilir.
+D Uygulanabilir; toksin immünolojik yöntemlerle aranır.
+E Uygulanamaz; yüksek pH’lı bu besiyeri V. cholerae içindir.
+T Sorbitollü MacConkey=E. coli O157:H7’yi renksiz kolonileriyle ayırmaya yarayan besiyeri.
+T Shiga benzeri toksin=Protein sentezini durdurup damar endoteline zarar veren EHEC toksini.
+#2-5 E
+S Kızamık solunum yoluyla, damlacık ve hava ile bulaşır. Diğer virüsler fekal-oral yolla yayılabilir.
+A HAV’ın temel bulaş yolu fekal-oraldır.
+B Norwalk (norovirüs) kirli besin, su ve temasla bulaşır.
+C Rotavirüs fekal-oral yolla kolay yayılır.
+D Enterik adenovirüsler fekal-oral bulaşabilir.
+E Kızamık çok bulaşıcı bir solunum yolu virüsüdür.
+T Fekal-oral bulaş=Dışkıdaki etkenin el, su veya besinle ağza ulaşması.
+T Hava yolu bulaşı=Havada asılı kalan küçük parçacıklarla yayılma.
+#2-6 A
+S III ve V yanlıştır. Dışkıda normal flora yoğun olduğu için yalnız Gram boyama yetmez. E. histolytica karaciğer gibi bağırsak dışı organlara da yayılabilir.
+A III ve V yanlış ifadelerdir.
+B IV doğru kabul edilir; Widal testi tifo için kullanılan serolojik testtir.
+C I ve II doğrudur; LT adenilat siklazı uyarıp cAMP’yi artırır, uzun bekleyen örnek uygun değildir.
+D IV bu listeye girmez, çünkü yanlış değildir.
+E I ve IV doğru ifadelerdir.
+T Labil toksin=Isıya duyarlı, cAMP’yi artırarak sulu ishal yapan ETEC toksini.
+T Amip apsesi=E. histolytica’nın en sık karaciğerde oluşturduğu iltihaplı boşluk.
+#2-7 B
+S Toksikozda hastalığı besinde önceden oluşmuş toksin yapar. S. aureus enterotoksini bunun klasik örneğidir ve belirtiler birkaç saatte başlar.
+A V. cholerae toksinini bağırsakta çoğalırken üretir.
+B Toksin besinle hazır alınır, bakterinin çoğalması gerekmez.
+C EPEC bağırsak hücresine yapışarak hastalık yapar.
+D Shigella epitele girer; bu bir enfeksiyondur.
+E Diğer etkenler toksikoz tanımına uymaz.
+T Toksikoz=Besinde önceden oluşmuş toksinin alınmasıyla gelişen zehirlenme.
+T Enterotoksin=Bağırsağı etkileyerek kusma veya ishal yapan toksin.
+#2-8 E
+S I ve IV yanlıştır. C. difficile için sulu dışkı örneği alınır. Ascaris lumbricoides’in temel konağı insandır ve zoonoz sayılmaz.
+A III ve V doğrudur; HAV fekal-oral bulaşır, H. pylori antijeni dışkıda aranır.
+B II doğrudur; kümes hayvanları Campylobacter için önemli kaynaktır.
+C II doğru olduğu için bu birleşim uymaz.
+D III ve V doğru ifadelerdir.
+E I’de örnek türü, IV’te bulaş kaynağı yanlış verilmiştir.
+T Zoonoz=Hayvanlardan insana bulaşabilen hastalık.
+T Rektal sürüntü=Rektumdan eküvyonla alınan örnek.
+#2-9 D
+S Parazitler dışkıya aralıklı çıkabilir. Bu nedenle farklı günlerde alınmış en az üç örnek incelenir, tek örnek yeterli değildir.
+A Doğrudur; dişi kıl kurdu yumurtalarını perianal bölgeye bırakır.
+B Doğrudur; yumurtalar insan dışkısıyla toprağa geçer.
+C Doğrudur; çiğ veya az pişmiş yumurta önemli kaynaktır.
+D Yanlıştır; tek negatif örnek enfeksiyonu dışlamaz.
+E Doğrudur; toksin uygunsuz hazırlanmış konservede oluşabilir.
+T Selofan bant yöntemi=Perianal bölgeden kıl kurdu yumurtası toplama yöntemi.
+T Trichuris=Kalın bağırsakta yaşayan kamçılı solucan.
+#2-11 D
+S II ve III yanlıştır. Taenia yumurtası atıldığında zaten bulaştırıcıdır, toprakta olgunlaşması gerekmez. Çengelli solucan yumurtası ince kabukludur; kalın protein kılıf Ascaris’i düşündürür.
+A I doğrudur; ETEC turist ishalinin en sık etkenidir.
+B IV doğrudur; bu yüzden birleşim uymaz.
+C IV ve V doğru kabul edilen ifadelerdir.
+D Olgunlaşma ve kabuk özellikleri yanlış verilmiştir.
+E I, IV ve V doğru ifadelerdir.
+T Hymenolepis nana=İnsandan insana doğrudan bulaşabilen cüce tenya.
+T Onkosfer=Tenya yumurtasındaki altı çengelli embriyo.
+#2-12 A
+S Shiga toksini, sığır kaynağı ve az pişmiş etle bulaşan kanlı ishal EHEC’i gösterir. Hemolitik üremik sendrom önemli komplikasyondur.
+A Üç özelliğin tümü EHEC ile uyumludur.
+B EPEC bebeklerde sulu ishal yapar, Shiga toksini üretmez.
+C ETEC LT ve ST toksinleriyle sulu ishal yapar.
+D V. cholerae pirinç suyu görünümünde ishal yapar.
+E Yersinia farklı bir cinstir; bu faj toksiniyle tanımlanmaz.
+T Bakteriyofaj=Bakteriyi enfekte eden ve gen taşıyabilen virüs.
+T Doğal konak=Etkenin doğada sürekli bulunduğu canlı.
+#2-13 D
+S Kistik fibrozis 7. kromozomdaki CFTR geninin mutasyonlarıyla oluşur. Hastalık otozomal çekinik kalıtılır.
+A DMD distrofin genidir ve Duchenne kas distrofisiyle ilişkilidir.
+B Gen doğrudur ama kalıtım X’e bağlı değildir.
+C Duchenne kas distrofisini tanımlar.
+D Hem gen hem kalıtım biçimi doğrudur.
+E MEFV ailevi Akdeniz ateşiyle ilişkilidir.
+T CFTR=Epitel hücresinde klorür taşıyan kanal proteini.
+T Otozomal çekinik=Hastalık için iki değişmiş alel gereken, cinsiyetten bağımsız kalıtım.
+#2-14 B
+S Kistik fibrozis tek bir lokustaki CFTR geniyle ilgilidir. Farklı mutasyonları vardır, yani alelik heterojenite gösterir; lokus heterojenitesi göstermez.
+A Doğrudur; belirtiler çoğunlukla çocuklukta başlar.
+B Yanlıştır; lokus heterojenitesinde farklı genler aynı hastalığı yapar.
+C Doğrudur; CFTR’de çok sayıda farklı mutasyon tanımlanmıştır.
+D Doğrudur; monogenik bir hastalıktır.
+E Doğrudur; terde yüksek klorür tanıyı destekler, genetik testle doğrulanabilir.
+T Alelik heterojenite=Aynı gendeki farklı mutasyonların aynı hastalığı yapması.
+T Lokus heterojenitesi=Farklı genlerdeki mutasyonların aynı hastalığı yapması.
+#2-20 D
+S Kafa travması hipotalamus veya hipofiz sapını etkileyip vazopressini azaltabilir. Santral diyabet insipidusta bol ve seyreltik idrar çıkar.
+A Vazopressin artarsa su tutulur ve idrar azalır.
+B Oksitosin artışı bu poliüriyi açıklamaz.
+C Prolaktin eksikliği idrar miktarını böyle artırmaz.
+D ADH olmayınca toplayıcı kanaldan su geri emilemez.
+E Kortizol artışı travma sonrası ani ve ağır poliürinin temel nedeni değildir.
+T Diyabet insipidus=ADH eksikliği veya direncine bağlı bol, seyreltik idrar çıkarma.
+T Poliüri=İdrar miktarının aşırı artması.
+#2-22 D
+S Gece verilen deksametazon ACTH’yi ve sabah kortizolünü baskılamalıdır. Baskılanma olmaması Cushing sendromunu düşündürür.
+A Synacthen sentetik ACTH’dir ve kortizolü uyarır.
+B Synacthen baskılama testi için kullanılmaz.
+C Conn sendromunda sorun aldosteron fazlalığıdır.
+D İlaç ve hastalık eşleşmesi doğrudur.
+E Hem test maddesi hem hastalık uygun değildir.
+T Deksametazon baskılama testi=Dış kaynaklı steroidle kortizolün azalıp azalmadığını ölçen test.
+T Synacthen testi=Sentetik ACTH ile adrenal yedeği ölçen test.
+#2-23 D
+S Tip I hiperlipoproteinemide şilomikronlar temizlenemez. Nedeni lipoprotein lipaz veya onu etkinleştiren apo C-II eksikliğidir.
+A SR-B1 HDL kolesterolünün hücreye alınmasında görev yapar.
+B LCAT eksikliğinde kolesterolün esterleşmesi bozulur.
+C Apo E bozukluğu tip III hiperlipoproteinemi yapar.
+D Trigliserit parçalanamaz ve şilomikron birikir.
+E LDL reseptör mutasyonu ailesel hiperkolesterolemi (tip II) yapar.
+T Lipoprotein lipaz=Şilomikron ve VLDL’deki trigliseriti parçalayan enzim.
+T Ksantom=Deri veya tendonda lipit birikimiyle oluşan kabartı.
+#2-24 D
+S 1 ve 2 doğrudur. Birincil yetmezlikte kortizol düşer, ACTH yükselir; ACTH’nin düşük olması nedeni hipofize kaydırır. Elektrolitler ise ters yöndedir: hiponatremi ve hiperkalemi.
+A 2 de doğrudur; düşük ACTH birincil nedeni dışlamaya yardım eder.
+B 3 yanlış olduğu için uymaz.
+C 3 yanlış olduğu için tümü doğru olamaz.
+D Kortizol ve ACTH hakkındaki iki ifade doğrudur.
+E 3 yanlıştır; aldosteron eksikliği sodyum kaybettirir, potasyumu yükseltir.
+T Primer adrenal yetmezlik=Bozukluğun adrenal korteksin kendisinde olduğu yetmezlik.
+T Hiperkalemi=Kanda potasyumun yüksek olması.
+#2-25 D
+S C-peptit vücudun kendi insülin yapımını gösterir. Tip 1 diyabette düşüktür, tip 2’de başlangıçta normal veya yüksektir.
+A İnsülin ölçümü dışarıdan verilen insülinden ve karaciğerdeki yıkımdan etkilenir.
+B Früktozamin son 2–3 haftanın glikoz kontrolünü gösterir.
+C Glikoz iki tipte de yükselir.
+D C-peptit insülinle eşit miktarda salınır ve ayırımda yararlıdır.
+E Amilin rutin ayırıcı test değildir.
+T C-peptit=Proinsülinden insülin oluşurken ayrılan parça.
+T Früktozamin=Glikozla bağlanmış serum proteinlerinin ölçüsü.
+#2-26 E
+S 1 ve 3 tanı ölçütüdür. HbA1c için tanı sınırı %8,5 değil %6,5’tir.
+A 2’deki HbA1c sınırı yanlıştır.
+B 2 yanlış olduğu için uymaz.
+C 2 yanlış olduğu için üçü birlikte doğru değildir.
+D 2 tek yanlış ifadedir.
+E Açlık glukozu ≥126 ve OGTT 2. saat ≥200 mg/dL tanı koydurur.
+T HbA1c=Son yaklaşık 2–3 ayın ortalama glikozunu yansıtan glikozillenmiş hemoglobin.
+T OGTT=75 gram glikoz içildikten sonra kan şekerinin ölçüldüğü test.
+#2-27 E
+S 4 ve 5 yanlıştır. Graves’te T4 yükselir, TSH baskılanır. Tedavi T4 vermek değil, hormon yapımını veya etkisini azaltmaktır.
+A 1 ve 2 doğrudur; hastalık otoimmündür ve yaygın guatr yapar.
+B 3 doğrudur; hastaların çoğunda TSH reseptörünü uyaran antikor vardır.
+C 5 de yanlış olduğu için eksik kalır.
+D 4 de yanlış olduğu için eksik kalır.
+E Hem TSH düzeyi hem tedavi yanlış verilmiştir.
+T TSI=TSH reseptörünü uyararak hormon yapımını artıran antikor.
+T Negatif geri bildirim=Artan hormonun kendi uyarıcısını baskılaması.
+#2-28 D
+S TSH yüksek, serbest T4 düşüktür; bu birleşim birincil hipotiroididir. Yüksek kolesterol, saç dökülmesi, ses kısıklığı ve soğuğa tahammülsüzlük de uyar.
+A Subklinik hipotiroidide TSH yüksek ama serbest T4 normaldir.
+B Graves hastalığında TSH düşük, T4 yüksektir.
+C Sekonder hipotiroidide TSH düşük veya uygunsuz normaldir.
+D Sorun tiroid bezindedir, hipofiz TSH’yi artırarak yanıt verir.
+E Sekonder hipertiroidide hem TSH hem T4 yüksek olur.
+T Primer hipotiroidi=Tiroid bezinin kendisinin yeterli hormon üretememesi.
+T Serbest T4=Proteine bağlı olmayan, etkin kullanılabilir tiroksin.
+#2-29 D
+S Uzun süreli yoğun alkol, yemek sonrası ağrı, kilo kaybı ve düşük fekal elastaz kronik pankreatiti gösterir. Elastaz düşüklüğü ekzokrin yetmezliğin bulgusudur.
+A Bağırsak iltihabında kalprotektin artar, elastaz düşüklüğü temel bulgu değildir.
+B Çölyakta otoantikorlar ve glutenle ilişki aranır.
+C Zollinger–Ellison’da gastrin ve asit fazlalığı ile ülser beklenir.
+D Klinik ve laboratuvar bulguları birlikte uyumludur.
+E Verner–Morrison’da bol sulu ishal ve hipokalemi öne çıkar.
+T Fekal elastaz=Pankreasın sindirim enzimi salgısını dışkıda ölçen test.
+T Ekzokrin yetmezlik=Pankreasın yeterli sindirim enzimi salgılayamaması.
+#2-30 A
+S Verner–Morrison sendromuna VIP salgılayan tümör (VIPoma) yol açar. VIP bağırsağa su ve elektrolit salgısını artırır.
+A Plazma VIP yüksekliği tanıyı destekler.
+B Fekal elastaz pankreas ekzokrin işlevini gösterir.
+C Fekal kalprotektin bağırsak iltihabını gösterir.
+D 5-HIAA karsinoid sendromda idrarda artar.
+E Üre solunum testi H. pylori tanısında kullanılır.
+T VIPoma=Vazoaktif intestinal peptid salgılayan nöroendokrin tümör.
+T WDHA sendromu=Sulu ishal, hipokalemi ve mide asidi azlığı birlikteliği.

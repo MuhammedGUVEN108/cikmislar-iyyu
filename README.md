@@ -15,3 +15,7 @@ Kayıt kimliği `iyyu-d3-kN-YYYY-YYYY-qNNN` biçimindedir. Zorunlu alanlar: `id`
 `committee` her kayıtta yazılmalıdır; eksikse 1. Kurul sayılır. Kaynakta cevap anahtarı yoksa `sourceKeys` boş dizi kalır, cevap tahmin edilmez. İptal edilen soruda `status` değeri `cancelled` olur.
 
 Yapay zekâ açıklamaları eklenirse `window.ARCHIVE_EXPLANATIONS` ve `window.ARCHIVE_GLOSSARY` kullanılır.
+
+## AI desteği
+
+Metinler `tools/ai/*.txt` içindedir. `py -3 -X utf8 tools/ai/build.py` veri dosyasını üretir, `node tools/check.cjs` denetler. Açıklamalar yapay zekâ üretimidir, bağımsız akademik doğrulama yapılmadı. Eksik veya tartışmalı sorulara açıklama eklenmez; liste ve gerekçeler `build.py` içindeki `X` sözlüğündedir.

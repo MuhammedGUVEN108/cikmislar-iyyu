@@ -1,0 +1,369 @@
+#1-1 B
+S Tanım gıdaya erişim hakkını anlatıyor. Yeterli, sağlıklı ve güvenilir gıdaya sürekli erişebilmek gıda güvencesidir.
+A Gıda güvenliği, gıdanın tüketene zarar vermemesiyle ilgilidir; erişim hakkını tanımlamaz.
+B Gıda güvencesi yeterli, sağlıklı ve güvenilir gıdaya erişimi bir hak olarak ele alır.
+C Yeterlilik tanımın yalnız bir parçasıdır; sağlık, güvenilirlik ve tercih boyutunu kapsamaz.
+D Gıda serbestliği bu tanım için kullanılan yerleşik bir terim değildir.
+E Seçicilik kişinin besin tercihiyle ilgilidir, erişim hakkını anlatmaz.
+T Gıda güvencesi=Herkesin her zaman yeterli, sağlıklı ve güvenilir gıdaya erişebilmesi.
+T Gıda güvenliği=Gıdanın biyolojik, kimyasal ve fiziksel tehlikelerden arındırılmış olması.
+#1-2 C
+S Çöp, cam kırığı ve böcek gibi yabancı cisimler fiziksel kirliliktir. Biyolojik kirlilik bakteri, virüs, parazit ve küf gibi canlılardan kaynaklanır.
+A Doğru bilgidir; güvenli gıda bu hijyen basamaklarının birlikte uygulanmasıyla sağlanır.
+B Doğru bilgidir; kişisel hijyen gıdaya dokunan çalışanların temizliğini kapsar.
+C Yanlış bilgidir; sayılan örnekler biyolojik değil fiziksel kirliliğe girer.
+D Doğru bilgidir; güvenilir yerden alma ve tarih kontrolü besin hijyeninin parçasıdır.
+E Doğru bilgidir; pişirme tekniği ve araç gereç temizliği mutfak ve servis hijyenine girer.
+T Fiziksel kirlilik=Gıdaya cam, taş, saç gibi yabancı cisimlerin karışması.
+T Biyolojik kirlilik=Gıdada mikroorganizma, parazit veya bunların toksinlerinin bulunması.
+#1-3 D
+S I, III ve IV doğrudur. II yanlıştır, çünkü kolay morarma ve kanama C veya K vitamini eksikliğini düşündürür. V yanlıştır, çünkü riboflavin B2’dir ve pellagra niasin (B3) eksikliğinde görülür.
+A II yanlış olduğu için bu birleşim uymaz.
+B II yanlıştır; E vitamini eksikliğinde nöromüsküler bulgular ve hemoliz öne çıkar.
+C V yanlıştır; B12 kobalamindir, riboflavin değildir.
+D C vitamini–diş eti kanaması, B6–anemi ve A vitamini–kseroftalmi eşleşmeleri doğrudur.
+E Hem II hem V yanlış eşleşme içerir.
+T Kseroftalmi=A vitamini eksikliğinde konjonktiva ve korneanın kuruması.
+T Pellagra=Niasin eksikliğinde dermatit, ishal ve demansla giden hastalık.
+#1-5 B
+S I ve II yanlıştır. Çürük yükü artık yalnız gelişmiş ülkelere özgü değildir ve kadınlarda çürük prevalansı genelde daha düşük bulunmaz. III, IV ve V doğrudur.
+A III doğru bir ifadedir; çürük bulaşıcı olmayan hastalıklar arasında sayılır.
+B I ve II yanlıştır; çürük düşük ve orta gelirli ülkelerde de yaygındır, kadınlarda ise sıklıkla daha fazla bildirilir.
+C III ve IV doğrudur; serbest şekerin azaltılması temel önlemdir.
+D V doğrudur; eğitim düzeyi düştükçe ağız hastalığı yükü artar.
+E Bu üç ifadenin tümü doğrudur, soru yanlışları istiyor.
+T Prevalans=Belirli bir zamanda toplumda hastalığı bulunanların oranı.
+T Serbest şeker=Gıdaya eklenen şekerler ile bal, şurup ve meyve suyundaki şekerler.
+#1-6 A
+S Okul temelli ağız sağlığı programları çocuklara erken yaşta ulaşır ve koruyucu davranış kazandırır. Bu nedenle etkili bir sağlığı geliştirme uygulamasıdır.
+A Doğrudur; okul programları fırçalama, flor ve beslenme eğitimini geniş gruplara ulaştırır.
+B Yanlıştır; ağız bakımı eğitimi ailede başlar, diş hekimi ve okul bunu destekler.
+C Yanlıştır; en yaygın iki sorun diş çürüğü ve periodontal hastalıklardır.
+D Yanlıştır; yalnız tedaviyle çözüm pahalı ve yetersizdir, koruyucu hizmet gerekir.
+E Yanlıştır; diyabet ile periodontal hastalık birbirini iki yönlü etkiler.
+T Sağlığı geliştirme=Kişilerin sağlıklarını etkileyen etkenler üzerindeki denetimini artırma süreci.
+T Periodontal hastalık=Dişi çevreleyen diş eti ve destek dokuların iltihabi hastalığı.
+#1-7 B
+S I’in ilk yarısı doğru olsa da vardığı sonuç yanlıştır. Farkındalık düşükse birinci basamak taraması daha da önemlidir. II ve III doğrudur.
+A I’deki “birinci basamağa gerek yoktur” sonucu yanlıştır.
+B Harcamaların arttığı ve tıbbi beslenme tedavisinin sürekli değerlendirilmesi gerektiği doğrudur.
+C III doğrudur; beslenme tedavisi tanıdan itibaren bakımın parçasıdır.
+D I yanlış, II doğrudur; bu şık tersini söylüyor.
+E II de doğrudur; diyabetin küresel maliyeti giderek artmaktadır.
+T Tıbbi beslenme tedavisi=Hastaya özel planlanan ve izlenen beslenme düzenlemesi.
+T Birinci basamak=Sağlık sistemine ilk başvurulan, koruyucu ve temel hizmetlerin verildiği basamak.
+#1-8 E
+S Soruda östrojenle vücudun kendi hormonu kastediliyor. Çevresel endokrin bozucular dışarıdan alınıp hormon sistemini etkileyen maddelerdir.
+A Bisfenol A plastiklerde bulunur ve östrojen benzeri etki gösterebilir.
+B Kadmiyum hormon sistemini etkileyebilen bir ağır metaldir.
+C Birçok pestisitin endokrin bozucu etkisi bildirilmiştir.
+D Atrazin gibi bazı herbisitler bu grupta değerlendirilir.
+E Östrojen doğal bir hormondur. Çevreye karışan sentetik östrojenler ayrıca ele alınır.
+T Endokrin bozucu=Hormonların yapımını, taşınmasını veya etkisini değiştiren dış kaynaklı madde.
+T Bisfenol A=Bazı plastik ve reçinelerde kullanılan, östrojen benzeri etkili kimyasal.
+#1-9 C
+S GİS kanama sintigrafisinde görüntüleme enjeksiyonla birlikte başlar. Sülfür kolloid kandan hızla temizlendiği için üç saat beklemek kanamayı kaçırır.
+A Doğrudur; Tc-99m sülfür kolloid ve işaretli eritrositler kullanılabilir.
+B Doğrudur; kanama odağındaki aktivite zamanla artar.
+C Yanlıştır; dinamik çekime hemen başlanır.
+D Doğrudur; lümendeki kan bağırsak hareketiyle yer değiştirir.
+E Doğrudur; yöntem dakikada yaklaşık 0,1 mL düzeyindeki yavaş kanamaya duyarlıdır.
+T Radyofarmasötik=Tanı veya tedavi için kullanılan, radyoaktif madde içeren bileşik.
+T Dinamik görüntüleme=Aktivitenin dağılımını art arda alınan görüntülerle izleme.
+#1-10 E
+S Sintigrafinin ayırma gücü küçük nodüllerde yetersizdir. Bu nedenle 1 cm altındaki nodüller için uygun ilk inceleme değildir.
+A Uygun endikasyondur; bezin tutulum düzeyi ve dağılımı görülür.
+B Uygun endikasyondur; Basedow–Graves hastalığında yaygın artmış tutulum beklenir.
+C Uygun endikasyondur; subakut tiroiditte tutulum azalır.
+D Uygun endikasyondur; Haşitoksikozu Graves’ten ayırmaya yardımcı olur.
+E Uygun değildir; 1 cm altındaki nodüller sintigrafide güvenilir seçilemez.
+T Haşitoksikoz=Hashimoto tiroiditinin seyrinde görülen geçici tirotoksikoz.
+T Endikasyon=Bir inceleme veya tedavinin yapılması için uygun gerekçe.
+#1-11 A
+S Hipertiroidide çarpıntı ve taşikardi büyük ölçüde beta-adrenerjik etkiyle ilişkilidir. Beta blokerler bu kardiyovasküler belirtileri hızla azaltır.
+A Doğrudur; propranolol çarpıntı, taşikardi ve tremoru azaltır.
+B Yanlıştır; tiroid hormonunun fazlası bradikardi değil taşikardi yapar.
+C Yanlıştır; antitiroid ilaçların doğrudan antianjinal etkisi yoktur.
+D Yanlıştır; ağır hipotiroidinin son evresi miksödem komasıdır.
+E Yanlıştır; belirtileri maskeleme özelliği antitiroid ilaçlar için tanımlanmaz.
+T Miksödem koması=Uzun süre tedavisiz kalan hipotiroidinin yaşamı tehdit eden ağır tablosu.
+T Beta bloker=Beta-adrenerjik reseptörleri engelleyerek kalp hızını azaltan ilaç.
+#1-12 A
+S Lateral hipotalamus açlık, ventromediyal çekirdek tokluk merkezidir. Lateral alan uyarılınca yeme artar.
+A Doğrudur; lateral alanın uyarılması aşırı yemeye (hiperfaji) yol açar.
+B Yanlıştır; ventromediyal çekirdek açlık değil tokluk merkezidir.
+C Yanlıştır; lateral alan uyarılınca yeme isteği artar, hasarında kaybolur.
+D Yanlıştır; ventromediyal çekirdek uyarılınca yeme durur.
+E Yanlıştır; diğer şıklar merkezleri ters tanımlıyor.
+T Hiperfaji=Aşırı yemek yeme.
+T Afaji=Yemek yememe veya yutamama durumu.
+#1-13 B
+S Kalsitriol bağırsaktan kalsiyum emilimini artırır ve serum kalsiyumunu yükseltir. Hiperkalsemide kullanılması tabloyu ağırlaştırır.
+A Endikasyondur; PTH eksikliğinde azalan aktif D vitamininin yerini tutar.
+B Endikasyon değildir, kontrendikasyondur.
+C Kemik mineralizasyonunu desteklemek için kullanılabilir.
+D Endikasyondur; erişkinde mineralizasyon bozukluğunu düzeltmeye yardım eder.
+E Endikasyondur; özellikle D vitamininin aktifleşemediği raşitizmde yararlıdır.
+T Kalsitriol=D vitamininin böbrekte oluşan aktif biçimi, 1,25-(OH)2 D3.
+T Kontrendikasyon=Bir tedavinin zarar verebileceği için uygulanmaması gereken durum.
+#1-14 C
+S Annedeki D vitamini fazlalığı fetüste kalsiyumu yükseltir. Yüksek kalsiyum fetal paratiroidleri baskılar, yani hiperparatiroidizm değil hipoparatiroidizm beklenir.
+A Doğru bilgidir; bebekte uzun süren hiperkalsemi gelişme geriliği yapabilir.
+B Doğru bilgidir; gebelikte aşırı doz fetüs için zararlı olabilir.
+C Yanlıştır; fetal paratiroid işlevi artmaz, baskılanır.
+D Doğru bilgidir; bağırsaktan emilim ve kemikten salınım artar.
+E Doğru bilgidir; baskılanan paratiroidler doğumdan sonra kalsiyumu koruyamaz.
+T Hipervitaminoz=Bir vitaminin vücutta zararlı düzeyde birikmesi.
+T Parathormon=Kan kalsiyumunu yükselten paratiroid hormonu.
+#1-15 B
+S Kortikosteroidler bağışıklık yanıtını baskılar. Bu nedenle immünstimülan değil immünosüpresiftirler.
+A Doğrudur; adrenal korteks doğal kortikosteroidleri üretir.
+B Yanlıştır; lenfosit işlevini ve sitokin yapımını azaltırlar.
+C Doğrudur; prostaglandin ve lökotrien oluşumunu azaltırlar.
+D Doğrudur; alerjik iltihabı baskılarlar.
+E Doğrudur; ACTH özellikle kortizol sentezini uyarır.
+T İmmünosüpresif=Bağışıklık yanıtını baskılayan.
+T ACTH=Hipofizden salgılanan ve adrenal korteksi uyaran hormon.
+#1-16 D
+S Aldosteron mineralokortikoiddir; temel işi sodyum tutmak ve potasyum atmaktır. Antiinflamatuar etki glukokortikoidlere aittir.
+A Doğrudur; aldosteron zona glomerulozada yapılır.
+B Doğrudur; anjiyotensin II aldosteron salgısını uyarır.
+C Doğrudur; sodyumla birlikte su da tutulur.
+D Yanlıştır; belirgin antiinflamatuar etkisi yoktur.
+E Doğrudur; distal tübül ve toplayıcı kanaldaki mineralokortikoid reseptörlerine bağlanır.
+T Mineralokortikoid=Sodyum, potasyum ve su dengesini düzenleyen steroid hormon.
+T Zona glomeruloza=Adrenal korteksin aldosteron üreten en dış tabakası.
+#1-17 C
+S Glukokortikoidler karaciğerde glikojen sentazı inhibe etmez, etkinleştirir. Glikojen depolanması bu yolla artar; şıkta neden ile sonuç çelişiyor.
+A Doğrudur; insüline karşıt etkiyle kan şekerini yükseltirler.
+B Doğrudur; glukoneogenez artar, çevre dokuda glikoz kullanımı azalır.
+C Yanlıştır; glikojen sentaz uyarılır, inhibe edilmez.
+D Doğrudur; birçok çevre dokuda glikoz girişi azalır.
+E Doğrudur; insülinin yağ yıkımını baskılayan etkisine karşı koyarlar.
+T Glukoneogenez=Karbonhidrat dışı kaynaklardan yeni glikoz yapımı.
+T Glikojen sentaz=Glikozu glikojene ekleyen enzim.
+#1-18 D
+S Dopamin prolaktin salgısını baskılar. Kabergolin D2 reseptör agonisti olduğu için aynı etkiyi gösterir.
+A Desmopressin ADH benzeridir; santral diyabet insipidusta kullanılır.
+B Konivaptan vazopressin reseptör antagonistidir.
+C Mekasermin rekombinant IGF-1’dir ve büyüme bozukluğunda kullanılır.
+D Kabergolin dopamin agonistidir, hiperprolaktinemi tedavisinde kullanılır.
+E Kosintropin sentetik ACTH’dir ve adrenal işlev testinde kullanılır.
+T Dopamin agonisti=Dopamin reseptörünü uyaran madde.
+T Hiperprolaktinemi=Kanda prolaktin düzeyinin yükselmesi.
+#1-20 B
+S Laksatif etki dışkının yumuşayıp kolay atılmasıdır. Pürgatif ve katartik etki daha güçlüdür, sulu dışkılamaya yol açar.
+A Pürgatif etki yumuşatmadan daha güçlü bir bağırsak boşaltımını anlatır.
+B Laksatifler dışkıyı yumuşatır ve defekasyonu kolaylaştırır.
+C Katartikler güçlü ve sıvı dışkılama oluşturur.
+D Müshil, sürgün yapıcı ilaçlar için kullanılan genel halk terimidir.
+E İshal amaçlanan etki değildir.
+T Laksatif=Dışkıyı yumuşatarak dışkılamayı kolaylaştıran ilaç.
+T Defekasyon=Dışkının rektumdan dışarı atılması.
+#1-21 D
+S Sorbitol emilmeyen bir şeker alkolüdür ve suyu lümende tutar. Bu yüzden ozmotik laksatiftir, stimülan değildir.
+A Bisakodil bağırsak mukozasını ve sinir ağını uyaran stimülan laksatiftir.
+B Fenolftalein stimülan gruptandır.
+C Hint yağı risinoleik aside dönüşüp bağırsağı uyarır.
+D Sorbitol ozmotik etkiyle çalışır.
+E Sena gibi antrakinonlar kolon hareketini uyarır.
+T Ozmotik laksatif=Bağırsak boşluğunda su tutarak dışkıyı yumuşatan ilaç.
+T Stimülan laksatif=Bağırsak hareketini ve salgısını uyaran ilaç.
+#1-22 C
+S Proton pompa inhibitörleri bazı CYP enzimlerini uyarmaz, inhibe eder. Bu yüzden fenitoin ve bazı benzodiazepinlerin düzeyi yükselebilir.
+A Doğrudur; B12’nin besinden ayrılması için mide asidi gerekir.
+B Doğrudur; asit azalınca bakteri çoğalması kolaylaşır.
+C Yanlıştır; özellikle omeprazol CYP2C19’u inhibe eder.
+D Doğrudur; fenitoin metabolizması yavaşlayabilir.
+E Doğrudur; diazepam gibi ilaçların yıkımı azalabilir.
+T Sitokrom P450=Birçok ilacı metabolize eden karaciğer enzim ailesi.
+T Enzim inhibisyonu=Enzim etkinliğinin azalması, o enzimle yıkılan ilaçların birikebilmesi.
+#1-23 B
+S Sodyum bikarbonat bağırsaktan emilip kan pH’ını etkileyebilir. Bu nedenle sistemik antasiddir ve metabolik alkaloza yol açabilir.
+A Magnezyum bileşikleri çok az emilir, daha çok lümende etkilidir.
+B Bikarbonat kolay emilir ve sistemik etki gösterir.
+C Kalsiyum bileşikleri klasik sınıflamada sistemik olmayan gruptadır.
+D Opiyatlar antasid değildir.
+E Alüminyum bileşikleri büyük ölçüde lümende kalır.
+T Antasid=Mide asidini kimyasal olarak nötrleştiren ilaç.
+T Metabolik alkaloz=Bikarbonat artışı veya asit kaybıyla kan pH’ının yükselmesi.
+#1-24 A
+S PGE2 parietal hücrede EP3 reseptörü üzerinden cAMP’yi azaltır. Asit salgısı düşer, mukus ve bikarbonat artar.
+A PGE2 mide asidini azaltan ve mukozayı koruyan prostaglandindir.
+B Tromboksan A2 trombosit kümelenmesi ve damar daralması yapar.
+C PGF2α daha çok düz kas ve uterus kasılmasıyla ilişkilidir.
+D PGD2 mast hücresi kaynaklıdır ve alerjik yanıtta rol alır.
+E Türevlerin hepsi asit salgısını baskılamaz.
+T Parietal hücre=Midede hidroklorik asit ve intrinsik faktör salgılayan hücre.
+T Mizoprostol=Mide koruyucu olarak kullanılan sentetik PGE1 benzeri.
+#1-25 A
+S Marihuana benzeri etki, kannabinoid bir ilacı gösterir. Dronabinol sentetik THC’dir ve kemoterapi bulantısında kullanılır.
+A Dronabinol kannabinoiddir; bırakılınca yoksunluk belirtileri görülebilir.
+B Omeprazol proton pompa inhibitörüdür, antiemetik değildir.
+C Vildagliptin DPP-4 inhibitörü bir antidiyabetiktir.
+D Trimetobenzamid antiemetiktir ama kannabinoid değildir.
+E Mifepriston progesteron ve glukokortikoid reseptör antagonistidir.
+T Kannabinoid=Esrar bitkisindeki THC’ye benzer etki gösteren bileşik.
+T Antiemetik=Bulantı ve kusmayı önleyen ilaç.
+#1-26 D
+S Sukralfat asidik ortamda jel oluşturup ülser tabanına yapışır. Asit salgısını azaltmaz, mukozayı örterek korur.
+A Omeprazol proton pompasını inhibe ederek asidi azaltır.
+B Ranitidin H2 reseptörünü bloke eder.
+C Simetidin de H2 reseptör blokeridir.
+D Sukralfat koruyucu bir tabaka oluşturur.
+E Varfarin antikoagülandır; ülserde kanama riskini artırır.
+T Sukralfat=Ülser tabanına yapışarak koruyucu örtü oluşturan ilaç.
+T H2 reseptör blokeri=Histaminin parietal hücredeki etkisini engelleyerek asidi azaltan ilaç.
+#1-27 A
+S Metoklopramid kemoreseptör triger bölgede D2 reseptörünü bloke eder. Yüksek dozda 5-HT3 reseptörünü de engeller.
+A Hem dopamin hem 5-HT3 antagonizmasıyla antiemetik etki gösterir.
+B Asetilkolin bir nörotransmiterdir, antiemetik ilaç değildir.
+C Diazepam GABA-A üzerinden etkili bir benzodiazepindir.
+D Hiyosin muskarinik antagonisttir ve taşıt tutmasında kullanılır.
+E Aprepitant NK1 reseptör antagonistidir.
+T Kemoreseptör triger bölge=Kandaki uyaranları algılayıp kusmayı başlatabilen beyin sapı bölgesi.
+T 5-HT3 reseptörü=Bulantı ve kusma yolunda rol alan serotonin reseptörü.
+#1-28 D
+S Histamin, gastrin ve asetilkolin parietal hücreyi uyarır. PGE2 ise cAMP’yi azaltarak asit salgısını düşürür.
+A Histamin H2 reseptörüyle asit salgısını artırır.
+B Gastrin parietal hücreyi ve histamin salınımını uyarır.
+C Asetilkolin M3 reseptörü üzerinden asidi artırır.
+D PGE2 asit salgısını azaltır, mukusu artırır.
+E İlk üç madde uyarıcı olduğu için “hepsi” olamaz.
+T Gastrin=Midedeki G hücrelerinden salgılanan ve asidi artıran hormon.
+T cAMP=Hücre içinde hormon sinyalini ileten ikinci haberci.
+#1-29 D
+S Potasyum iyodür tiroidi kararlı iyotla doyurur. Böylece radyoaktif I-131’in bezde birikmesi azalır.
+A Liotironin T3’tür, radyoaktif iyot tutulumunu acilen engellemez.
+B Metimazol hormon sentezini azaltır ama iyotun beze girişini engellemez.
+C Propranolol yalnız adrenerjik belirtileri azaltır.
+D Potasyum iyodür maruziyetten önce veya hemen sonra verildiğinde bezi korur.
+E Levotiroksin T4’tür, acil koruma sağlamaz.
+T Radyoaktif iyot=Tiroidde biriken ve dokuya ışın veren iyot izotopu.
+T Wolff–Chaikoff etkisi=Yüksek iyotun tiroid hormon yapımını geçici olarak baskılaması.
+#1-30 A
+S Tablo Graves hastalığıdır. Metimazolün bilinen yan etkileri arasında agranülositoz, kolestaz, lupus benzeri tablo ve hipoprotrombinemi vardır; hipotansiyon ve bradikardi tipik değildir.
+A Metimazolle ilişkili beklenen yan etki değildir.
+B Lupus benzeri bulgular bildirilmiştir.
+C Hipoprotrombinemi seyrek görülen bir yan etkidir.
+D Metimazol kolestatik tipte karaciğer hasarı yapabilir.
+E Agranülositoz en önemli ciddi yan etkidir; ateş ve boğaz ağrısı uyarıcıdır.
+T Agranülositoz=Nötrofillerin ileri derecede azalması ve ağır enfeksiyon riski.
+T Ekzoftalmi=Göz küresinin öne doğru çıkması.
+#1-31 D
+S Rosiglitazon PPAR-γ agonistidir ve çevre dokuda insülin duyarlılığını artırır. Diğer dört ilaç beta hücresinden insülin salgılatır.
+A Klorpropamid birinci kuşak sülfonilüredir, insülin salgılatır.
+B Nateglinid meglitinid grubundandır, kısa süreli insülin salgılatır.
+C Gliburid ikinci kuşak sülfonilüredir.
+D Rosiglitazon insülin salgısını artırmadan duyarlılığı yükseltir.
+E Gliklazid sülfonilüredir ve beta hücresini uyarır.
+T Tiazolidindion=PPAR-γ üzerinden insülin duyarlılığını artıran ilaç grubu.
+T Sülfonilüre=Beta hücresinde K-ATP kanalını kapatarak insülin salgılatan ilaç.
+#1-33 A
+S Terle sodyum ve hacim kaybı renin–anjiyotensin sistemini uyarır, aldosteron artar. Aldosteron ter bezinde de sodyum geri emilimini artırır. Baştaki tiyosiyanat bilgisi bu mekanizmayla ilgili değildir.
+A Aldosteron böbrek ve ter bezinde sodyumu tutar.
+B Kortizonun mineralokortikoid etkisi zayıftır ve bu yanıtın temel hormonu değildir.
+C Betametazon sentetik bir glukokortikoiddir, vücutta salgılanmaz.
+D Kortizol öncelikle metabolizma ve stres yanıtında görev alır.
+E ACTH kortizolü uyarır; ter bezindeki sodyum emilimini doğrudan yönetmez.
+T Renin–anjiyotensin sistemi=Kan hacmi azalınca aldosteronu ve damar tonusunu artıran sistem.
+T Isıya uyum=Sıcakta terin sodyum içeriğinin zamanla azalması.
+#1-34 E
+S İnsülin depolama hormonudur; glikoz kullanımını, glikojen yapımını ve yağ depolanmasını artırır. Karaciğere glikoz girişi GLUT2 ile olur; insülin burada girişi dolaylı artırır.
+A Kas ve yağda GLUT4’ü zara taşır, karaciğerde glikozun hücrede tutulmasını kolaylaştırır.
+B Glikojen sentazı etkinleştirir.
+C Glikolizin düzenleyici enzimlerini uyarır.
+D Yağ asitlerinin trigliserit olarak depolanmasını destekler.
+E Dört ifade de insülinin depolayıcı etkisini anlatır.
+T GLUT4=Kas ve yağ hücresinde insüline duyarlı glikoz taşıyıcısı.
+T Anabolik hormon=Yapım ve depolamayı artıran hormon.
+#1-35 A
+S Adsorban etki, toksin ve irritanları yüzeye bağlamaktır. Bizmut bileşikleri bu yolla dışkı kıvamını artırır.
+A Bizmut toksinleri bağlar ve mukozayı örter.
+B Atropin muskarinik blokajla bağırsak hareketini azaltır.
+C Loperamid opioid reseptörü üzerinden peristaltizmi azaltır.
+D Difenoksin de opioid türevidir.
+E Dantron stimülan laksatiftir, ishali artırır.
+T Adsorban=Maddeleri yüzeyinde tutan bileşik.
+T Peristaltizm=Bağırsağın içeriği ilerleten dalgasal kasılması.
+#1-36 D
+S Tiyoüre türevlerinin sık yan etkisi döküntü, ciddi olanları agranülositoz ve karaciğer hasarıdır. Hipertansiyon bu ilaçların tipik yan etkisi değildir.
+A Agranülositoz ciddi ve bilinen bir yan etkidir.
+B Makülopapüler döküntü en sık görülenlerdendir.
+C Özellikle propiltiourasil ağır hepatite yol açabilir.
+D Hipertansiyon bu ilaçlarla ilişkili beklenen bir etki değildir.
+E Protrombin azalması seyrek de olsa bildirilmiştir.
+T Tiyoüre türevi=Tiroid peroksidazı inhibe eden antitiroid ilaç grubu.
+T Hipoprotrombinemi=Kanda protrombinin azalması ve kanama eğilimi.
+#1-38 A
+S Difenoksilat opioid yapılıdır ve bağırsak düz kasında itici hareketi azaltır. İçerik daha uzun kaldığı için su emilimi artar.
+A Difenoksilat antidiyareiktir; kötüye kullanımı önlemek için atropinle birlikte sunulur.
+B Sıvı vazelin kayganlaştırıcı laksatiftir.
+C Mannitol ozmotik etkiyle dışkıyı sulandırır.
+D Agar kitle oluşturan laksatiftir.
+E Kepek lif içeriğiyle dışkı kitlesini artırır.
+T Antidiyareik=İshali azaltan ilaç.
+T Kitle oluşturan laksatif=Su çekip şişerek dışkı hacmini artıran lifli madde.
+#1-39 D
+S İnsülin peptit yapılıdır ve ağızdan alınırsa sindirilir. Bu nedenle deri altına uygulanır.
+A Glipizid ağızdan kullanılan sülfonilüredir.
+B Klorpropamid ağızdan kullanılan sülfonilüredir.
+C Metformin ağızdan kullanılan biguaniddir.
+D İnsülin SC yolla uygulanan antidiyabetiktir.
+E Glukagon enjeksiyonla verilebilir ama kan şekerini yükseltir, antidiyabetik değildir.
+T Subkutan=Deri altına uygulanan.
+T Biguanid=Karaciğerde glikoz yapımını azaltan ilaç grubu; örneği metformin.
+#1-40 A
+S Proton pompa inhibitörü asidi azaltınca gastrin yükselir. Gastrinin uyardığı oksintik bezler genişleyerek fundik gland poliplerini oluşturur.
+A Uzun süreli PPI kullanımıyla ilişkilidir.
+B Foveolar tip adenom displazili bir lezyondur, PPI ile tipik bağı yoktur.
+C Tübüler adenom daha çok atrofik gastrit ve intestinal metaplaziyle ilişkilidir.
+D Pilorik gland adenomu otoimmün gastrit zemininde görülebilir.
+E Oksintik adenom ana ve parietal hücre farklılaşması gösteren nadir bir lezyondur.
+T Hipergastrinemi=Kanda gastrin düzeyinin yükselmesi.
+T Oksintik bez=Mide gövde ve fundusunda asit ve pepsinojen salgılayan bez.
+#1-42 A
+S Mide adenomları yaşla artar ve genellikle ileri yaşta, kronik gastrit zemininde görülür. Genç erişkinlerde en sık görülmesi beklenmez.
+A Yanlıştır; tipik hasta 50 yaş üzerindedir.
+B Doğrudur; atrofi ve intestinal metaplazi zemin hazırlar.
+C Doğrudur; 2 cm üzerinde karsinom riski belirgin artar.
+D Doğrudur; çoğu belirtisizdir, bazıları kanama ve anemi yapar.
+E Doğrudur; klasik kaynaklarda bu oran yaklaşık %30 verilir.
+T İntestinal metaplazi=Mide epitelinin bağırsak tipi epitele dönüşmesi.
+T Adenom=Displazi içeren, bez yapısından kaynaklanan iyi huylu tümör.
+#1-43 E
+S Hiperplastik polip yenilenme yanıtıdır ve kanserleşme riski düşüktür. Diğer seçenekler mide karsinomu riskini daha belirgin artırır.
+A Nitrozaminler intestinal tip mide kanseriyle ilişkili karsinojenlerdir.
+B Adenomatöz polip displazi içerir ve öncü lezyondur.
+C Atrofik gastrit metaplazi ve displazi basamaklarını başlatabilir.
+D Pernisiyöz anemi otoimmün atrofik gastritle birlikte riski artırır.
+E Hiperplastik polipte risk seçenekler içinde en düşüktür, özellikle küçük lezyonlarda.
+T Prekanseröz lezyon=Kansere dönüşme olasılığı artmış doku değişikliği.
+T Pernisiyöz anemi=İntrinsik faktör eksikliğine bağlı B12 eksikliği anemisi.
+#1-44 C
+S Görselde mide duvarı yaygın kalınlaşmış, lümene uzanan ayrı bir kitle yok. Bu “deri matara” görünümü linitis plastikadır ve diffüz tip karsinomu düşündürür.
+A Ülserovejetan tümörde ülser ve kabarık kitle birlikte görülür.
+B Polipoid tümör lümene doğru büyür.
+C Yaygın sertleşme ve kalınlaşma linitis plastikaya uyar.
+D Nodüler tipte sınırlı bir kitle beklenir.
+E Mukozal plak yüzeyel ve sınırlıdır, tüm duvarı kalınlaştırmaz.
+T Linitis plastika=Mide duvarının tümörle yaygın kalınlaşıp sertleşmesi.
+T Desmoplazi=Tümöre karşı yoğun bağ dokusu oluşması.
+#1-45 B
+S Seçenekler içinde mideye en özgü olan marjinal zon (MALT) lenfomasıdır. H. pylori enfeksiyonuyla güçlü ilişkisi vardır.
+A Burkitt lenfoma daha çok çene veya ileoçekal bölgeyi tutar.
+B MALT lenfoması midenin tipik düşük dereceli lenfomasıdır.
+C Hodgkin lenfoma birincil olarak midede çok nadirdir.
+D Küçük lenfositik lenfoma daha çok kan, kemik iliği ve lenf düğümü tutar.
+E Anaplastik büyük hücreli lenfoma midede seyrektir.
+T MALT=Mukozayla ilişkili lenfoid doku.
+T Marjinal zon=Lenfoid folikülün dışındaki B hücresi bölgesi.
+#1-46 D
+S Villöz adenomlar geniş yüzeylerinden bol mukus, protein ve potasyum kaybettirebilir. Sonuçta hipoproteinemi ve hipokalemi gelişebilir.
+A Hiperplastik polip belirgin sıvı ve elektrolit kaybı yapmaz.
+B Juvenil polip daha çok kanama veya prolapsusla fark edilir.
+C Tübüler adenomda salgı kaybı villöz adenoma göre azdır.
+D Büyük villöz adenom bu tablonun klasik nedenidir.
+E Leiomyom düz kas kaynaklıdır ve mukus salgılamaz.
+T Villöz yapı=Parmaksı uzantılar oluşturan büyüme biçimi.
+T Hipokalemi=Kanda potasyumun düşük olması.
