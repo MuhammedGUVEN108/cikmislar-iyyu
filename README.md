@@ -18,4 +18,4 @@ Yapay zekâ açıklamaları eklenirse `window.ARCHIVE_EXPLANATIONS` ve `window.A
 
 ## AI desteği
 
-Metinler `tools/ai/*.txt` içindedir. `py -3 -X utf8 tools/ai/build.py` veri dosyasını üretir, `node tools/check.cjs` denetler. Açıklamalar yapay zekâ üretimidir, bağımsız akademik doğrulama yapılmadı. Eksik veya tartışmalı sorulara açıklama eklenmez; liste ve gerekçeler `build.py` içindeki `X` sözlüğündedir.
+Şu an yalnız 2025-2026 sorularında var. Metinler `tools/ai/*.txt` içindedir. `py -3 -X utf8 tools/ai/build.py` veri dosyasını üretir, `node tools/check.cjs` denetler. Açıklamalar yapay zekâ üretimidir, bağımsız akademik doğrulama yapılmadı. Eksik veya tartışmalı sorulara açıklama eklenmez; liste ve gerekçeler `build.py` içindeki `X` sözlüğündedir.
