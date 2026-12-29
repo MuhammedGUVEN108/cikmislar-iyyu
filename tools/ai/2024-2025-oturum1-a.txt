@@ -1,0 +1,315 @@
+#1-11 E
+S Omeprazol, lansoprazol, pantoprazol ve esomeprazol proton pompasını geri dönüşümsüz engeller. Famotidin ise H2 reseptör antagonistidir.
+A Proton pompa inhibitörüdür; H+/K+ ATPaz’ı engeller.
+B Proton pompa inhibitörüdür, omeprazolle aynı yoldan etki eder.
+C Proton pompa inhibitörüdür, aynı gruptandır.
+D Omeprazolün S-izomeridir ve proton pompasını engeller.
+E Histaminin H2 reseptörüne bağlanmasını engeller, pompaya doğrudan etki etmez.
+T Proton pompası=Paryetal hücrede asit salgısının son basamağını yürüten H+/K+ ATPaz.
+T H2 reseptör antagonisti=Histaminin asit salgılatıcı etkisini engelleyen ilaç; örneği famotidin.
+#1-12 E
+S Sukralfat asit ortamda etkinleşir. Antasitler mide pH’ını yükselttiği için birlikte alınırsa etkisi azalır.
+A Doğrudur; ülserli yüzeyde fiziksel bir engel oluşturur.
+B Doğrudur; proteinlere bağlanarak yaklaşık 6 saat örtü sağlar.
+C Doğrudur; prostaglandin ve mukus yapımını destekleyerek mukozayı korur.
+D Doğrudur; aç karnına alınınca ülser yüzeyine daha iyi bağlanır.
+E Yanlıştır; antasit pH’ı yükseltir ve sukralfatın etkinleşmesini azaltır.
+T Sukralfat=Sükroz sülfat ve alüminyum içeren, ülser yüzeyini örten ilaç.
+T Sitoprotektif etki=Mukoza hücrelerini hasara karşı koruyan etki.
+#1-13 A
+S Sodyum bikarbonat suda kolay çözünür ve asidi hemen nötrleştirir. Mideden hızla uzaklaştığı ve emildiği için etkisi kısa sürer.
+A Etkisi en çabuk başlayan ve en kısa süren antasittir.
+B Hidrotalsit alüminyum ve magnezyum içerir, etkisi daha uzundur.
+C Magnezyum oksit daha yavaş çözünür ve etkisi daha uzun sürer.
+D Alüminyum hidroksit yavaş başlar ve uzun etkilidir.
+E Magaldrat alüminyum-magnezyum bileşiğidir, etkisi daha uzundur.
+T Antasit=Mide asidini kimyasal olarak nötrleştiren ilaç.
+T Sistemik antasit=Emilerek kanda alkaloz yapabilen antasit; örneği sodyum bikarbonat.
+#1-14 C
+S Misoprostol PGE1 türevidir. Hem asit salgısını azaltır hem de mukus ve bikarbonatı artırarak mukozayı korur.
+A Doğrudur; metil grubu ilacı yıkıma daha dayanıklı yapar.
+B Doğrudur; EP3 reseptörü üzerinden asit salgısını azaltır.
+C Yanlıştır; sitoprotektif etki misoprostolün temel özelliklerindendir.
+D Doğrudur; NSAİİ’lerin azalttığı prostaglandinin yerini tutar.
+E Doğrudur; uterusu kasar ve düşüğe yol açabilir.
+T Misoprostol=Ağızdan kullanılan sentetik PGE1 türevi.
+T NSAİİ ülseri=Prostaglandin yapımının baskılanmasıyla oluşan mide veya duodenum ülseri.
+#1-15 E
+S Kusmayı önlemek için D2 reseptörü bloke edilir. Reseptörün uyarılması ise bulantı ve kusma yapar.
+A İlişkilidir; ondansetron ve granisetron bu yolla etki eder.
+B İlişkilidir; aprepitant NK1 reseptörünü bloke eder.
+C İlişkilidir; dimenhidrinat ve meklizin H1 reseptörünü bloke eder.
+D İlişkilidir; dronabinol CB1 reseptörünü uyarır.
+E İlişkili değildir; antiemetikler D2 reseptörünü uyarmaz, bloke eder.
+T Kemoreseptör trigger zon=Kandaki uyaranları algılayıp kusmayı başlatan beyin sapı bölgesi.
+T Aprepitant=Kemoterapi kusmasında kullanılan NK1 reseptör antagonisti.
+#1-16 E
+S Sıvı vazelin dışkıyı yumuşatan ve kayganlaştıran bir laksatiftir. İshalde değil kabızlıkta kullanılır.
+A Pektin bağırsakta su ve toksinleri tutan bir adsorbandır.
+B Kodein opioiddir ve bağırsak hareketlerini yavaşlatır.
+C Karboksimetil selüloz su tutarak dışkının kıvamını artırır.
+D Oral rehidratasyon tuzları kaybedilen sıvı ve elektroliti yerine koyar.
+E Kayganlaştırıcı laksatif olduğu için ishalde kullanılmaz.
+T Laksatif=Dışkılamayı kolaylaştıran ilaç.
+T Oral rehidratasyon=Kaybedilen su ve tuzun ağızdan yerine konması.
+#1-17 E
+S Hareket hastalığı vestibüler sistemden kaynaklanır; muskarinik ve H1 reseptörleri rol oynar. D2 antagonisti haloperidol bu tabloda etkili değildir.
+A Skopolamin muskarinik reseptörleri bloke eder ve en etkili seçeneklerdendir.
+B Dimenhidrinat H1 antihistaminiktir ve yolculuktan önce kullanılır.
+C Difenhidramin hem antihistaminik hem antikolinerjik etkilidir.
+D Meklizin H1 antihistaminiktir ve baş dönmesinde de kullanılır.
+E Haloperidol antipsikotiktir; hareket hastalığı tedavisinde yeri yoktur.
+T Skopolamin=Hareket hastalığında deri bandı olarak da kullanılan antikolinerjik ilaç.
+T Vestibüler sistem=İç kulakta denge ve hareketi algılayan sistem.
+#1-18 A
+S Lipidde çözünen hormonlar hücre zarını geçer ve hücre içindeki reseptörlere bağlanır. Yüzey reseptörü suda çözünen hormonların özelliğidir.
+A Yanlıştır; reseptörleri sitoplazma veya çekirdektedir.
+B Doğrudur; gen ifadesini değiştirerek yeni protein yaptırırlar.
+C Doğrudur; proteine bağlı taşındıkları için uzun süre kalırlar.
+D Doğrudur; suda az çözündüklerinden taşıyıcı proteinlere bağlanırlar.
+E Doğrudur; lipid yapılı zarlardan kolay geçerler.
+T Lipidde çözünen hormon=Steroidler ve tiroid hormonları gibi hücre zarını geçebilen hormon.
+T Hücre içi reseptör=Hormona bağlanınca DNA üzerinde gen ifadesini düzenleyen reseptör.
+#1-19 A
+S Metformin insülin direncini azaltır, karaciğerde glikoz yapımını baskılar ve kilo aldırmaz. Bu yüzden obez tip 2 diyabetlide ilk seçenektir.
+A İnsülin duyarlılığını artırır ve kilo aldırmaz.
+B İnsülin kilo aldırabilir; ilk basamak seçenek değildir.
+C İnkretin temelli ilaçlar kilo verdirebilir, ancak sorudaki klasik ilk seçenek değildir.
+D Meglitinidler insülin salgılatır, dirence doğrudan etki etmez.
+E Klorpropamid sülfonilüredir; insülin salgılatır ve kilo aldırabilir.
+T İnsülin direnci=Dokuların insüline beklenenden az yanıt vermesi.
+T Metformin=Karaciğerin glikoz yapımını azaltan biguanid grubu ilaç.
+#1-20 A
+S Meglitinidler insülin salgısını hızlı ve kısa süreli artırır. Yemekten hemen önce alınır ve tokluk şekerini düşürür.
+A Repaglinid ve nateglinid bu gruptadır; öğün atlanırsa doz da atlanır.
+B Metformin daha çok açlık şekerini düşürür, insülin salgılatmaz.
+C Tiazolidindionların etkisi haftalar içinde yavaş gelişir.
+D Biguanidler metforminin grubudur, kısa etkili salgılatıcı değildir.
+E Sorbinil aldoz redüktaz inhibitörüdür, kan şekerini düşürmez.
+T Meglitinid=Beta hücresindeki potasyum kanalını kapatıp kısa süreli insülin salgılatan ilaç.
+T Postprandiyal=Yemek sonrası döneme ait.
+#1-22 A
+S Kan kalsiyumu yükselince tiroidin C hücreleri kalsitonin salgılar. Kalsitonin kalsiyumu ve fosfatı düşürür.
+A Kalsiyum artışı kalsitonin için temel uyarandır.
+B Gastrin kalsitonini baskılamaz, salgısını uyarır.
+C Bazı kemik ağrılarında yararı bildirilmiştir, ancak genel ağrı kesici olarak kullanılmaz.
+D Kalsitonin fosfat atılımını artırır, hiperfosfatemi yapmaz.
+E Diğer seçenekler doğru olmadığından bu şık uymaz.
+T Kalsitonin=Osteoklastı baskılayarak kan kalsiyumunu düşüren hormon.
+T C hücresi=Tiroidde kalsitonin salgılayan parafoliküler hücre.
+#1-24 C
+S İzofan (NPH) insülin orta etkilidir ve klasik sınıflamada etkisi yaklaşık 24 saate kadar sürer. Diğerleri daha uzun veya daha kısa etkilidir.
+A Protamin çinko insülin uzun etkilidir, etkisi 24 saati aşar.
+B Ultralente insülin uzun etkilidir, etkisi 24 saati aşabilir.
+C NPH klasik bilgide 24 saate yaklaşan orta etkili insülindir.
+D Regüler insülin kısa etkilidir, yaklaşık 6–8 saat sürer.
+E Semilente insülinin etkisi 24 saatten kısadır.
+T NPH insülin=Protaminle emilimi yavaşlatılmış orta etkili insülin.
+T Regüler insülin=Damardan da verilebilen kısa etkili insülin.
+#1-25 A
+S İnsülin lispro, amino asit dizisi değiştirilmiş hızlı ve kısa etkili bir analogdur. Diğerleri uzun etkili bazal analoglardır.
+A Hızla emilir ve yemekten hemen önce uygulanır.
+B Glarjin yaklaşık 24 saat süren bazal insülindir.
+C Detemir albümine bağlanarak uzun etki gösterir.
+D Degludec etkisi 24 saati aşan çok uzun etkili analogdur.
+E Glarjin, detemir ve degludec uzun etkili olduğundan yanlıştır.
+T İnsülin analoğu=Emilim hızı amino asit değişikliğiyle ayarlanmış insülin.
+T Bazal insülin=Öğünlerden bağımsız, gün boyu gereken insülini karşılayan uzun etkili insülin.
+#1-26 B
+S Somogyi fenomeninde gece hipoglisemi olur, karşı düzenleyici hormonlar sabah şekerini yükseltir. Sebep fazla insülin olduğundan doz azaltılır.
+A İnsülin tümüyle kesilmez; bu, ketoasidoz riski doğurur.
+B Gece hipoglisemisini önlemek için akşam dozu azaltılır.
+C Kortikosteroid kan şekerini daha da yükseltir.
+D Doz artırılırsa gece hipoglisemisi ağırlaşır.
+E Sabahki sorun hiperglisemidir, şeker vermek bunu artırır.
+T Somogyi fenomeni=Gece hipoglisemisine tepki olarak sabah gelişen hiperglisemi.
+T Karşı düzenleyici hormon=Glukagon, adrenalin, kortizol gibi kan şekerini yükselten hormon.
+#1-27 C
+S Süt yapımını prolaktin sağlar, dopamin ise prolaktini baskılar. Bromokriptin dopamin agonisti olduğu için laktasyonu durdurur.
+A Tirotropin tiroidi uyarır, süt yapımını baskılamaz.
+B Atriyal natriüretik peptid sodyum atılımını artırır, laktasyonla ilgili değildir.
+C D2 reseptörünü uyararak prolaktin salgısını azaltır.
+D Plazma osmolaritesi bir ölçümdür, ilaç değildir.
+E Vazopressin su dengesini düzenler, prolaktini baskılamaz.
+T Bromokriptin=Prolaktin salgısını azaltan dopamin agonisti.
+T Prolaktin=Ön hipofizden salgılanan ve süt yapımını sağlayan hormon.
+#1-28 C
+S Desmopresin ADH analoğudur ve endotelden faktör VIII ile von Willebrand faktörü salınımını artırır. Bu nedenle hafif hemofili A’da kullanılır.
+A Oktreotid somatostatin analoğudur.
+B Lanreotid somatostatin analoğudur, akromegalide kullanılır.
+C V2 reseptörü üzerinden faktör VIII düzeyini yükseltir.
+D Somatorelin büyüme hormonu salgılatan hormondur.
+E VİP bağırsakta salgıyı artıran bir peptittir, ADH analoğu değildir.
+T Desmopresin=V2 reseptörüne seçici, damar büzücü etkisi zayıf ADH analoğu.
+T Von Willebrand faktörü=Trombositleri damar duvarına bağlayan ve faktör VIII’i taşıyan protein.
+#1-29 A
+S Lityum tiroid hormonlarının bezden salınmasını engeller. Uzun süreli kullanımda guatr ve hipotiroidi yapabilir.
+A Tiroglobulinden hormon salınımını baskılar.
+B Asetilkolin nörotransmitterdir, bu amaçla kullanılan bir ilaç değildir.
+C Adrenalin tiroid hormonu salınımını engelleyen bir ilaç değildir.
+D Asetilkolin B şıkkında da yazılıdır; tiroid salınımını engelleyen ilaç değildir.
+E Prolaktin süt yapımını sağlar, tiroid salınımını engellemez.
+T Lityum=Bipolar bozuklukta kullanılan, tiroid işlevinin izlenmesini gerektiren ilaç.
+T Tiroglobulin=Tiroid hormonlarının üzerinde yapılıp depolandığı protein.
+#1-30 D
+S Metiltestosteron androjenik ve anabolik etkili bir steroiddir. Geçmişte bazı ileri meme kanserlerinde östrojen etkisine karşı kullanılmıştır.
+A Levotiroksin tiroid hormonudur, hipotiroidide kullanılır.
+B Adrenalin katekolamindir, steroid değildir.
+C Serotonin amin yapılı bir nörotransmitterdir.
+D Seçeneklerdeki tek anabolik steroiddir.
+E Kalsitonin peptit yapılıdır ve kalsiyumu düşürür.
+T Anabolik steroid=Protein yapımını ve kas kütlesini artıran testosteron türevi.
+T Virilizasyon=Androjen etkisiyle kadında kıllanma ve ses kalınlaşması gelişmesi.
+#1-31 C
+S Levotiroksin eksik tiroid hormonunu yerine koyar ve negatif geri bildirimle TSH’yi azaltır. TSH’yi artırmak için kullanılmaz.
+A Doğrudur; hipotiroidinin temel tedavisidir.
+B Doğrudur; doz yaşa, kiloya, kalp hastalığına ve TSH’ye göre ayarlanır.
+C Yanlıştır; levotiroksin TSH’yi baskılar.
+D Doğrudur; alüminyum hidroksit ilacı bağırsakta bağlayarak emilimini azaltır.
+E Doğrudur; T4’ün sentetik biçimidir.
+T Levotiroksin=Sentetik T4; dokularda T3’e dönüşür.
+T Negatif geri bildirim=Hormon artışının kendi uyarıcı hormonunu baskılaması.
+#1-32 B
+S Propiltiyourasil tiroid peroksidazı engelleyerek hormon yapımını azaltır. Ayrıca dokularda T4’ün T3’e dönüşümünü yavaşlatır.
+A Levotiroksin tiroid hormonudur, hipotiroidide kullanılır.
+B Tiyonamid grubu antitiroid ilaçtır.
+C Denosumab RANKL’a karşı antikordur, osteoporozda kullanılır.
+D Sodyum florür kemik ve dişle ilişkilidir, antitiroid değildir.
+E Plikamisin hiperkalsemi ve Paget hastalığında kullanılmış bir ilaçtır.
+T Tiroid peroksidaz=İyodun tiroglobuline bağlanmasını sağlayan enzim.
+T Tiyonamid=Propiltiyourasil ve metimazolü içeren antitiroid ilaç grubu.
+#1-33 E
+S Cinsiyet hormonları, büyüme hormonu, glukokortikoidler ve tiroid hormonları kemik ve kalsiyum dengesini etkiler. Beta blokerlerin bilinen belirgin bir etkisi yoktur.
+A Östrojen ve androjenler kemik kaybını azaltır.
+B Büyüme hormonu kemik yapımını ve kalsiyum emilimini etkiler.
+C Glukokortikoidler kalsiyum emilimini azaltır ve osteoporoz yapar.
+D Fazla tiroid hormonu kemik yıkımını artırır.
+E Beta blokerler kalsiyum metabolizmasını düzenleyen ilaçlardan sayılmaz.
+T Kemik rezorpsiyonu=Osteoklastların kemiği yıkıp kalsiyumu kana vermesi.
+T Glukokortikoide bağlı osteoporoz=Uzun süreli kortizon kullanımında gelişen kemik kaybı.
+#1-34 A
+S Amiodaronun yapısında bol iyot vardır. Bu yüzden hem hipotiroidi hem hipertiroidi yapabilir ve tiroid işlevi izlenir.
+A İyot içeren tek antiaritmik seçenektir.
+B Levotiroksin tiroid hormonudur, antiaritmik değildir.
+C Liotironin sentetik T3’tür, antiaritmik değildir.
+D Propranolol antiaritmik etkilidir ama iyot içermez.
+E Diğer seçenekler tanıma uymadığı için yanlıştır.
+T Amiodaron=Yarı ömrü çok uzun, iyot içeren sınıf III antiaritmik.
+T Wolff–Chaikoff etkisi=Fazla iyodun tiroid hormonu yapımını geçici olarak baskılaması.
+#1-35 D
+S Orlistat mide ve pankreas lipazını engeller. Yağ parçalanamadığı için emilmez ve dışkıyla atılır.
+A Sibutramin beyinde geri alımı engelleyerek iştahı azaltırdı; kalp-damar riski nedeniyle piyasadan çekildi.
+B Modafinil uyanıklığı artıran bir ilaçtır.
+C Nikotin yağ emilimini engellemez.
+D Yağ emilimini bağırsakta azaltan ilaçtır.
+E Kafein merkezi uyarıcıdır, lipazı engellemez.
+T Orlistat=Obezitede kullanılan lipaz inhibitörü.
+T Steatore=Dışkıda fazla yağ bulunması; orlistatın beklenen yan etkisi.
+#1-36 A
+S Leptin yağ dokusundan salgılanır ve hipotalamustaki reseptörlerine bağlanır. İştahı azaltır, enerji harcanmasını artırır.
+A Tokluk ve enerji dengesini yöneten merkez buradadır.
+B Hipofiz hormon salgılar, leptinin iştah etkisinin ana yeri değildir.
+C Adrenal medulla katekolamin salgılar.
+D Meme dokusu iştahı düzenlemez.
+E Tiroid metabolizma hızını etkiler ama leptinin iştah merkezi değildir.
+T Leptin=Yağ dokusunun salgıladığı tokluk hormonu.
+T Arkuat çekirdek=Hipotalamusta açlık ve tokluk sinyallerini işleyen çekirdek.
+#1-37 C
+S Eritroplaki ağızdaki öncü lezyonlar içinde kanserleşme riski en yüksek olanıdır. Çoğunda ağır displazi veya karsinom bulunur.
+A Tüylü lökoplaki EBV ile ilişkilidir ve öncü lezyon sayılmaz.
+B Lökoplaki de öncü lezyondur ama riski eritroplakiden düşüktür.
+C Kırmızı, kadifemsi görünümlü en riskli lezyondur.
+D Aftöz stomatit ağrılı ve iyi huylu bir ülserdir.
+E Oral kandidiazis mantar enfeksiyonudur, kazınınca kalkar.
+T Eritroplaki=Başka bir hastalıkla açıklanamayan kırmızı ağız mukozası lezyonu.
+T Displazi=Epitel hücrelerinin düzen ve olgunlaşmasının bozulması.
+#1-38 B
+S Parotiste onkositik hücrelerle döşeli papiller-kistik yapılar ve lenfoid stroma Warthin tümörünü tanımlar. Sigara ile ilişkilidir.
+A Pleomorfik adenomda epitel, miyoepitel ve miksoid-kondroid stroma karışıktır.
+B Onkositik epitel ile lenfoid stroma birlikteliği tipiktir.
+C Asinik hücreli karsinomda granüllü seröz asiner hücreler görülür.
+D Mukoepidermoid karsinomda müköz, skuamöz ve ara hücreler bulunur.
+E Bu tümör pleomorfik adenom zemininde gelişen karsinomdur.
+T Warthin tümörü=Tükürük bezinin papiller kistadenoma lenfomatozumu.
+T Onkosit=Mitokondriden zengin, pembe granüllü sitoplazmalı hücre.
+#1-43 B
+S Midenin en sık lenfomaları marjinal zon (MALT) ve diffüz büyük B hücreli lenfomadır; seçeneklerde yalnız ilki vardır. MALT lenfoma H. pylori ile güçlü ilişkilidir.
+A Burkitt lenfoma daha çok çocuklarda, ileoçekal bölge ve çenede görülür.
+B H. pylori gastriti zemininde gelişir ve bakteri tedavisiyle gerileyebilir.
+C Hodgkin lenfoma genellikle lenf düğümünde başlar, midede çok nadirdir.
+D Küçük lenfositik lenfoma çoğunlukla kan, kemik iliği ve lenf düğümünü tutar.
+E Anaplastik büyük hücreli lenfoma T hücrelidir ve midede nadirdir.
+T MALT=Mukozayla ilişkili lenfoid doku.
+T Lenfoepitelyal lezyon=Lenfoma hücrelerinin bez epitelini istila edip bozması.
+#1-44 C
+S Mide duvarını kitle oluşturmadan yaygın tutan ve sertleştiren görünüm linitis plastikadır. Genellikle diffüz tip, taşlı yüzük hücreli karsinomda görülür.
+A Ülserovejetan tümörde hem kitle hem ülser vardır.
+B Polipoid tümör lümene doğru büyüyen kitle yapar.
+C Duvar yaygın kalınlaşır ve mide deri matara gibi olur.
+D Nodüler görünümde sınırlı kabarık odaklar bulunur.
+E Mukozal plak yüzeyel ve sınırlı bir kabarıklıktır.
+T Linitis plastika=Yaygın tümör ve fibrozisle sertleşmiş mide duvarı.
+T Taşlı yüzük hücresi=Müsinin çekirdeği kenara ittiği tümör hücresi.
+#1-45 E
+S Dil tonsilleri ve orofarenks HPV ilişkili skuamöz hücreli karsinomun tipik yeridir. Yaygın p16 pozitifliği HPV yolunu destekler.
+A Ameloblastoma çene kemiğinden gelişen odontojenik tümördür.
+B Odontoblastoma bu yerleşim ve p16 bulgusuyla uyumlu değildir.
+C Eritroplaki klinik bir lezyon adıdır, sert kitleyi tanımlamaz.
+D Sigara ve alkolle ilişkili yolda p16 genellikle negatiftir.
+E Yerleşim, skuamöz yapı ve p16 boyanması birlikte uyumludur.
+T p16=HPV’nin E7 proteini etkisiyle artan ve dolaylı belirteç olarak kullanılan protein.
+T Orofarenks=Bademcikler, dil kökü ve yumuşak damağı içeren yutak bölümü.
+#1-46 C
+S Ağızda kırmızı-mor, kolay kanayan polipoid lezyon piyojenik granulomu düşündürür. Mikroskopide granülasyon dokusu benzeri bol kapiller damar bulunur.
+A Fibroma soluk, sert ve bağ dokusundan zengindir; kolay kanamaz.
+B Mukosel mukus birikimiyle oluşan yumuşak bir şişliktir.
+C Damardan zengin ve kolay kanayan yapı bu tanıya uyar.
+D Adamantinoma nadir bir kemik tümörüdür.
+E Skuamöz hücreli karsinomda atipik keratinosit adaları aranır.
+T Piyojenik granuloma=Lobüler kapiller hemanjiom olarak da bilinen damarsal lezyon.
+T Granülasyon dokusu=Yeni damar ve fibroblastlardan oluşan onarım dokusu.
+#1-47 E
+S Akut apandisitin temel mekanizması lümenin tıkanmasıdır. Basınç artar, dolaşım bozulur ve bakteriler çoğalır.
+A Ascaris nadir bir tıkanma nedenidir, mekanizmanın kendisi değildir.
+B Lenfoid hiperplazi tıkanma nedenlerinden biridir.
+C Beslenme bozukluğu doğrudan mekanizma değildir.
+D Dehidratasyon apandisitin temel nedeni değildir.
+E Fekalit, lenfoid doku veya tümör sonuçta tıkanmaya yol açar.
+T Fekalit=Sertleşmiş dışkı parçası; apendiks tıkanmasının sık nedeni.
+T İskemi=Dokuya yeterli kan ulaşmaması.
+#1-48 A
+S Hastanede yatan yaşlı hastada ishal ve psödomembranlar C. difficile kolitini düşündürür. Antibiyotik kullanımı en önemli risk etkenidir.
+A Toksin A ve B mukozada hasar ve psödomembran oluşturur.
+B C. perfringens daha çok besin zehirlenmesi ve gazlı gangren yapar.
+C E. histolytica matara biçimli ülserler oluşturur.
+D G. lamblia ince bağırsakta emilim bozukluğu ve yağlı ishal yapar.
+E V. cholerae pirinç suyu gibi ishal yapar, mukozayı belirgin bozmaz.
+T Psödomembran=Fibrin, mukus, nötrofil ve hücre artığından oluşan yalancı zar.
+T Nozokomiyal=Hastanede edinilen.
+#1-49 E
+S Tifoda ülserler Peyer plaklarını izler ve bağırsağın uzun eksenine paralel, oval olur. Eksene dik ülserler tüberkülozu düşündürür.
+A Doğrudur; ağır tifoda bilinç bulanıklığı ve deliryum olabilir.
+B Kaynakta doğru kabul edilir; ateşe göre yavaş nabız klasik bulgudur.
+C Doğrudur; karın ve göğüste gül lekeleri çıkabilir.
+D Doğrudur; retiküloendotelyal sistem tutulunca karaciğer ve dalak büyür.
+E Yanlıştır; tifo ülserleri uzun eksene paraleldir.
+T Peyer plağı=Terminal ileumda yoğun lenfoid doku kümesi.
+T Rölatif bradikardi=Nabzın ateşten beklenenden yavaş olması.
+#1-50 A
+S Yersinia enterocolitica terminal ileumu ve mezenter lenf düğümlerini tutar. Sağ alt karın ağrısı yaparak apandisiti taklit eder.
+A Psödoapandisitin klasik etkenidir.
+B C. jejuni daha çok kolit yapar; seçenekler içindeki klasik etken değildir.
+C E. histolytica kolonda matara biçimli ülserler yapar.
+D C şıkkıyla aynı etkendir ve klasik yanıt değildir.
+E S. typhi ileumu tutar ama tifo tablosu öne çıkar.
+T Psödoapandisit=Apandisit normalken benzer ağrı ve ateşin görülmesi.
+T Mezenter lenfadenit=Bağırsak askısındaki lenf düğümlerinin iltihabı.
+#1-52 A
+S Lynch sendromu DNA yanlış eşleşme onarım genlerindeki kalıtsal mutasyonla oluşur. Sonuçta mikrosatellit instabilitesi ve erken yaşta kolon kanseri görülür.
+A MLH1, MSH2, MSH6 ve PMS2 bu gruptadır.
+B PTEN mutasyonu Cowden sendromuyla ilişkilidir.
+C KRAS mutasyonu genellikle sonradan kazanılır, Lynch nedeni değildir.
+D APC mutasyonu ailesel adenomatöz polipozis yapar.
+E SMAD4 juvenil polipozis ile ilişkilidir.
+T MMR=DNA kopyalanırken oluşan yanlış eşleşmeleri düzelten onarım sistemi.
+T Mikrosatellit instabilitesi=Kısa tekrar dizilerinin uzunluğunun onarım kusuruyla değişmesi.

@@ -1,0 +1,216 @@
+#2-44 B
+S Kwashiorkor çocuklarda ağır protein yetersizliğiyle ortaya çıkar. Ödem, karaciğer yağlanması ve deri-saç değişiklikleri görülür.
+A Tipik olarak sütten kesilen küçük çocuklarda görülür.
+B Enerji alımı görece yeterliyken protein belirgin eksiktir.
+C B1 vitamini eksikliği beriberi yapar.
+D Yoksul ve gıdaya erişimin sınırlı olduğu ülkelerde sıktır.
+E Folat eksikliği megaloblastik anemi yapar.
+T Kwashiorkor=Ödemle giden ağır protein malnütrisyonu.
+T Hipoalbüminemi=Kanda albüminin düşmesi; ödeme katkıda bulunur.
+#2-45 A
+S Pellegra niasin (B3 vitamini) eksikliğidir. Dermatit, diyare ve demans üçlüsüyle tanınır.
+A Doğru tanımdır; triptofan eksikliği de katkıda bulunabilir.
+B Demir eksikliği mikrositer anemi yapar.
+C Obezite fazla enerji alımıyla ilişkilidir.
+D Toz hastalığı pnömokonyozdur, akciğeri etkiler.
+E Hipertiroidizm tiroid hormonu fazlalığıdır.
+T Pellegra=Dermatit, diyare ve demansla giden B3 vitamini eksikliği.
+T Triptofan=Vücutta niasine dönüşebilen esansiyel amino asit.
+#2-46 B
+S İlk süt dişi genellikle 6. ay dolayında çıkar. İlk diş hekimi muayenesi ilk dişle birlikte, 6–12 ay arasında önerilir.
+A İlkokul çağı koruyucu uygulamalar için çok geçtir.
+B İlk dişin çıkışıyla uyumlu ve önerilen dönemdir.
+C Bir yaş en geç sınırdır; muayene bu yaşa kadar yapılmış olmalıdır.
+D Bu seçenek ilk muayenenin zamanını değil kontrol sıklığını anlatır.
+E Amaç çürük oluşmadan önce korumaktır.
+T Erken çocukluk çağı çürüğü=Süt dişlerinde, çoğu kez gece biberonuyla ilişkili çürük.
+T Süt dişi=Yaklaşık 6. aydan itibaren çıkan geçici diş.
+#2-48 D
+S Erişkinler için günlük 2–2,5 litre su genel öneridir. Diğer ifadelerde vitamin, tuz, florür veya tanım bilgisi hatalıdır.
+A Skorbüt C vitamini eksikliğidir; D eksikliği raşitizm yapar.
+B Dünya Sağlık Örgütü sınırı günde 5 gramın altıdır, 1 gram değildir.
+C Uygun dozda florür diş çürüğünü önleyen kabul edilmiş bir yöntemdir; risk aşırı alımdadır.
+D Genel öneriyle uyumludur; sıcak ve egzersizde gereksinim artar.
+E Gereksinimden fazla besin alınması aşırı beslenmedir.
+T Skorbüt=C vitamini eksikliğinde diş eti kanaması ve yara iyileşme bozukluğu.
+T Florozis=Aşırı florür alımıyla diş minesinde lekelenme.
+#2-50 A
+S Marasmus toplam enerji alımının ağır yetersizliğidir. Kas ve yağ dokusu erir, ödem beklenmez.
+A Hem enerji hem protein uzun süre yetersizdir.
+B Niasin eksikliği pellegra yapar.
+C Demir eksikliği anemi yapar.
+D Folat eksikliği megaloblastik anemiyle sonuçlanır.
+E Kalıtsal veya hormonal bir metabolizma hastalığı değil, beslenme yetersizliğidir.
+T Marasmus=Belirgin zayıflamayla giden, ödemsiz enerji malnütrisyonu.
+T Malnütrisyon=Besin alımının gereksinime göre yetersiz veya dengesiz olması.
+#2-51 C
+S Mide boşalma sintigrafisi mide hareket bozukluğu düşünülen hastalarda istenir. Basit özofagus reflüsü tek başına endikasyon değildir.
+A Endikasyondur; diyabette gastroparezi yemek sonrası yakınma yapar.
+B Endikasyondur; düzensiz mide boşalması kan şekeri kontrolünü bozabilir.
+C Endikasyon değildir; basit reflüde mide boşalmasını ölçmek gerekmez.
+D Endikasyondur; ülser yoksa boşalma bozukluğu araştırılabilir.
+E Endikasyondur; açıklanamayan bulantı ve kusmada gastroparezi aranır.
+T Gastroparezi=Tıkanıklık olmadan mide boşalmasının gecikmesi.
+T Mide boşalma sintigrafisi=Radyoaktif işaretli öğünün mideden çıkış hızını ölçen test.
+#2-52 E
+S Sintigrafinin ayırma gücü küçük nodüllerde yetersizdir. 1 cm ve altındaki nodüller ultrasonla değerlendirilir.
+A Endikasyondur; hipertiroidinin nedenini ayırmaya yarar.
+B Endikasyondur; yıkıma bağlı tabloda tutulum düşük bulunabilir.
+C Endikasyondur; Graves’te yaygın artmış tutulum görülür.
+D Endikasyondur; subakut tiroiditte tutulum belirgin azalır.
+E Endikasyon değildir; bu boyuttaki nodül sintigrafide seçilemeyebilir.
+T Soğuk nodül=Radyoaktif maddeyi çevre dokudan az tutan nodül.
+T Haşitoksikozis=Hashimoto’da depolanmış hormonun salınmasıyla oluşan geçici hipertiroidi.
+#2-53 C
+S Feokromositoma katekolamin salgılar ve metabolitleri metanefrinlerdir. Bu yüzden idrarda fraksiyone metanefrin istenir.
+A 17-ketosteroid adrenal androjen yapımını gösterir.
+B Serotonin karsinoid tümörle ilişkilidir.
+C Tümör metanefrinleri sürekli ürettiği için duyarlı bir testtir.
+D Plazma kortizolü Cushing veya yetmezlik araştırmasında kullanılır.
+E İdrar serbest kortizolü Cushing sendromu taramasında kullanılır.
+T Metanefrin=Adrenalinin COMT enzimiyle oluşan metaboliti.
+T Feokromositoma üçlüsü=Baş ağrısı, terleme ve çarpıntı ataklarının birlikteliği.
+#2-54 D
+S Aldosteron böbrekte sodyumu tutar, potasyumu attırır. Conn sendromunda bu nedenle hiperkalemi değil hipokalemi beklenir.
+A Doğrudur; aldosteron reninden bağımsız olarak fazla salınır.
+B Doğrudur; sodyum hafif artmış veya normalin üst sınırında olabilir.
+C Kaynakta doğru kabul edilir; iki taraflı hiperplazi primer aldosteronizmin sık nedenidir.
+D Yanlıştır; potasyum kaybı hipokalemi ve kas güçsüzlüğü yapar.
+E Doğrudur; yüksek aldosteron/renin oranı taramada kullanılır.
+T Conn sendromu=Aldosteron salgılayan adenoma bağlı primer aldosteronizm.
+T Aldosteron/renin oranı=Primer aldosteronizmin tarama testi.
+#2-55 A
+S Addison hastalığında kortizol eksiktir ve glikoz yapımı azalır. Bu nedenle hiperglisemi değil hipoglisemi eğilimi olur.
+A Bulgu değildir; kortizol eksikliği kan şekerini düşürür.
+B Bulgudur; artan ACTH ve MSH etkisi pigmentasyon yapar.
+C Bulgudur; aldosteron eksikliğinde sodyum kaybedilir.
+D Bulgudur; potasyum atılımı azalır.
+E Bulgudur; hidrojen iyonu atılamadığı için metabolik asidoz gelişir.
+T Glukoneogenez=Karbonhidrat dışı kaynaklardan glikoz yapılması.
+T POMC=ACTH ve melanosit uyarıcı hormonun ortak öncü proteini.
+#2-56 E
+S Konjenital adrenal hiperplazinin en sık nedeni 21-hidroksilaz eksikliğidir. Kortizol yapılamaz, ACTH artar ve öncüller androjene yönelir.
+A 17-alfa-hidroksilaz eksikliğinde androjen yapımı azalır.
+B 11-beta-hidroksilaz eksikliği de androjeni artırır ama daha seyrektir.
+C Desmolaz eksikliğinde bütün steroidlerin yapımı bozulur.
+D Sülfotransferaz eksikliği klasik nedenlerden değildir.
+E Olguların %90’dan fazlasından sorumludur.
+T 17-hidroksiprogesteron=21-hidroksilaz eksikliğinde yükselen tanı belirteci.
+T Tuz kaybettiren tip=Aldosteron eksikliğiyle hiponatremi ve hiperkalemi gelişen ağır biçim.
+#2-57 B
+S Sağlıklı kişide glikoz yüklemesi büyüme hormonunu baskılar. Akromegalide baskılanmanın olmaması klasik doğrulama testidir.
+A Prolaktin eşlik edebilir ama tanı koydurmaz.
+B OGTT sırasında büyüme hormonunun baskılanmaması tanıyı destekler.
+C Kortizol Cushing araştırmasında kullanılır.
+D Östrojen ölçümü akromegali tanısında kullanılmaz.
+E IGF-1 en iyi tarama testidir; kaynak doğrulama testi olarak OGTT’yi alır.
+T OGTT=Ağızdan glikoz verilip belirli aralıklarla kan alınan yükleme testi.
+T IGF-1=Büyüme hormonunun etkisiyle karaciğerde yapılan ve gün içinde az değişen faktör.
+#2-59 B
+S LDL reseptörü eksik olunca LDL kandan temizlenemez ve yükselir. Tendon ksantomlarıyla birlikte bu tablo tip II hiperlipoproteinemidir.
+A Tip I’de şilomikron ve trigliserit artar.
+B Ailesel hiperkolesterolemi tip IIa grubundadır.
+C Tip III’te apo E bozukluğu ve IDL artışı vardır.
+D Balık gözü hastalığı kısmi LCAT eksikliğidir, kornea bulanır.
+E Abetalipoproteinemide LDL neredeyse hiç yoktur.
+T Ailesel hiperkolesterolemi=LDL reseptör bozukluğuyla erken ateroskleroz yapan kalıtsal hastalık.
+T Tendon ksantomu=Özellikle Aşil tendonunda kolesterol birikimiyle oluşan şişlik.
+#2-60 D
+S Graves’te serbest T4 yüksektir ve geri bildirimle TSH baskılanır. İkisinin birden yüksek olması TSH salgılayan adenomu düşündürür.
+A Doğrudur; TSH reseptörüne karşı antikor gelişir.
+B Doğrudur; yaygın guatr ve göz bulguları tipiktir.
+C Doğrudur; TSH reseptör antikoru pozitiftir.
+D Yanlıştır; TSH düşük, FT4 yüksek beklenir.
+E Kaynakta doğru kabul edilir; antitiroid ilaç ve cerrahi de seçenektir.
+T TSH reseptör antikoru=Graves tanısını destekleyen, reseptörü uyaran antikor.
+T Radyoaktif iyot=Tiroid hücrelerinde toplanıp onları yıkan tedavi.
+#2-61 D
+S TSH yüksek, serbest T4 düşüktür; bu birleşim primer hipotiroididir. Dirençli hiperlipidemi, ses kısıklığı ve soğuğa tahammülsüzlük de uyar.
+A Ateroskleroz hiperlipideminin sonucudur, tiroid testlerini açıklamaz.
+B Graves’te TSH düşük, T4 yüksektir.
+C Sekonder hipotiroidide TSH düşük veya uygunsuz normal bulunur.
+D Bez yeterli hormon yapamaz, hipofiz TSH’yi artırır.
+E Sekonder hipertiroidide TSH ile birlikte T4 de yüksektir.
+T Primer hipotiroidi=Tiroid bezinin kendisinin yeterli hormon üretememesi.
+T Sekonder hiperlipidemi=Başka bir hastalığa bağlı lipit yüksekliği; hipotiroidi sık nedendir.
+#2-62 C
+S 75 gram OGTT’de 2. saat glikozunun 200 mg/dL veya üstü olması diyabet tanı ölçütüdür. Diğer şıklardaki sınırlar yanlıştır.
+A Açlık glikozu için sınır 126 mg/dL’dir.
+B HbA1c için tanı sınırı %6,5’tir.
+C Standart yükleme testinin tanı değerini verir.
+D Tokluk için 140 mg/dL tanı koydurmaz.
+E 140–199 mg/dL, 75 gram testte bozulmuş glikoz toleransını gösterir.
+T HbA1c=Son 2–3 ayın ortalama kan şekerini yansıtan ölçüm.
+T Bozulmuş glikoz toleransı=OGTT 2. saat değerinin 140–199 mg/dL olması.
+#2-63 B
+S C-peptit vücudun kendi insülin yapımını gösterir. Tip 1 diyabette düşük, tip 2’nin başlangıcında normal veya yüksektir.
+A İnsülin ölçümü dışarıdan verilen insülinden etkilenir.
+B İnsülinle eşit miktarda salınır ve tip ayrımında yararlıdır.
+C Glikoz her iki tipte de yükselir.
+D HbA1c glikoz kontrolünü gösterir, tipi ayırmaz.
+E Amilin rutin ayırıcı test olarak kullanılmaz.
+T C-peptit=Proinsülinden insülin oluşurken ayrılan parça.
+T Adacık otoantikoru=Tip 1 diyabeti destekleyen, anti-GAD gibi antikor.
+#2-65 C
+S Peptik ülserin en önemli nedeni H. pylori’dir. Üre solunum testi bakterinin üreaz enzimini gösterir ve etkeni invazif olmadan saptar.
+A Serum amilazı pankreatit araştırmasında kullanılır.
+B Fekal elastaz pankreasın ekzokrin yetmezliğini gösterir.
+C İşaretli üre parçalanır ve nefeste işaretli karbondioksit ölçülür.
+D D-ksiloz testi ince bağırsak emilimini değerlendirir.
+E Sekretin testi pankreas işlevi veya gastrinoma için kullanılır.
+T Üreaz=Üreyi amonyak ve karbondioksite parçalayan H. pylori enzimi.
+T Üre solunum testi=İşaretli üreyle aktif H. pylori enfeksiyonunu gösteren test.
+#2-71 A
+S III ve V yanlıştır. Ascaris lumbricoides insan parazitidir, zoonoz sayılmaz. C. difficile için rektal sürüntü değil dışkı örneği incelenir.
+A Yanlış ifadelerin ikisini de içerir.
+B IV doğrudur; dışkıda H. pylori antijeni aranabilir.
+C I ve II doğru bulaş yollarını verir.
+D IV doğru olduğu için bu birleşim uymaz.
+E I ve IV doğru ifadelerdir.
+T Zoonoz=Hayvandan insana bulaşan hastalık.
+T Ascaris lumbricoides=Yumurtası toprakta olgunlaşan, insanda yaşayan yuvarlak solucan.
+#2-73 A
+S III ve V yanlıştır. Gram boyama tek başına yetmez; lökosit ve parazit için direkt bakı ve özel boyalar gerekir. E. histolytica karaciğer apsesi de yapabilir.
+A Yanlış ifadelerin ikisini de içerir.
+B IV doğrudur; Gruber–Widal tifo serolojisinde kullanılır.
+C I ve II doğru kabul edilen ifadelerdir.
+D IV doğru olduğu için bu birleşim uymaz.
+E I ve IV doğru ifadelerdir.
+T Isıya duyarlı toksin (LT)=ETEC’in cAMP’yi artırarak sulu ishal yapan toksini.
+T Gruber–Widal testi=Salmonella antijenlerine karşı antikorları arayan aglütinasyon testi.
+#2-74 E
+S RSV solunum salgıları ve temasla bulaşır, bronşiyolit yapar. Diğerleri fekal-oral yolla yayılabilir.
+A HAV’ın temel bulaş yolu fekal-oraldır.
+B Norwalk virüsü kirli besin, su ve temasla bulaşır.
+C Rotavirüs fekal-oral yolla çok kolay yayılır.
+D Enterik adenovirüsler fekal-oral bulaşabilir.
+E RSV solunum yolu virüsüdür.
+T RSV=Süt çocuklarında bronşiyolitin en sık etkeni olan virüs.
+T Fekal-oral bulaş=Dışkıdaki etkenin el, su veya besinle ağza ulaşması.
+#2-76 D
+S Bağırsak parazitlerinin rutin tanısı dışkının mikroskopik incelenmesine dayanır. Kültür sınırlı durumlarda kullanılır.
+A Doğrudur; APS çoğaltır, TCBS agar Vibrio’yu ayırır.
+B Doğrudur; laktozu kullanmaz ve H2S ile siyah merkez oluşturur.
+C Doğrudur; kolera başlıca kirli suyla yayılır.
+D Yanlıştır; sık kullanılan yöntem kültür değil mikroskopidir.
+E Doğrudur; kıvrık Gram negatif basil martı kanadı gibi görünür.
+T TCBS agar=Vibrio cholerae’nin sarı koloni yaptığı seçici besiyeri.
+T Nativ-lugol inceleme=Dışkının serum fizyolojik ve iyotla mikroskopta incelenmesi.
+#2-77 A
+S HIV pozitif kişilerde özellikle Cryptosporidium gibi fırsatçı etkenler öne çıkar. Shigella bu grubun en sık etkenlerinden sayılmaz.
+A Yanlıştır; ileri immün yetmezlikte Cryptosporidium, mikrosporidia ve CMV aranır.
+B Doğrudur; lugol kist çekirdeklerini görünür kılar.
+C Doğrudur; dışkı antijen testi invazif değildir.
+D Doğrudur; rotavirüs küçük çocuk ishallerinin önemli etkenidir.
+E Doğrudur; giardiyaz emilimi bozarak yağlı ve kötü kokulu dışkı yapar.
+T Cryptosporidium=Aside dirençli boyanan, AIDS’te uzun süren sulu ishal yapan parazit.
+T Lugol=Parazit kistlerini boyamada kullanılan iyot çözeltisi.
+#2-78 B
+S Legionella su sistemlerinden solunan damlacıklarla bulaşır ve zatürre yapar. Diğer seçenekler sindirim sistemini tutan etkenlerdir.
+A Norwalk virüsü salgın gastroenterit yapar.
+B Legionella solunum yolu etkenidir; ishal eşlik etse de bağırsak enfeksiyonu etkeni sayılmaz.
+C Taenia saginata ince bağırsakta yaşayan sığır tenyasıdır.
+D Yersinia enterokolit ve psödoapandisit yapar.
+E E. coli O157:H7 kanlı ishal ve hemolitik üremik sendrom yapabilir.
+T Lejyoner hastalığı=Legionella’nın yaptığı ağır zatürre.
+T Hemolitik üremik sendrom=Hemolitik anemi, trombosit düşüklüğü ve böbrek yetmezliği birlikteliği.
